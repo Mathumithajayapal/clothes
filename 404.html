@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | Crème Façon</title>
+      <link rel="shortcut icon" href="images/logo.jpg" type="image/x-icon">
+    <meta name="description" content="The page you're looking for doesn't exist. Browse our fashion collections instead.">
+    <script src="tailwindcss.js"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: { extend: { fontFamily: { playfair: ['Playfair Display', 'serif'], cormorant: ['Cormorant Garamond', 'serif'] }, colors: { gold: '#c9a96e' } } }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap');
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
+        .float-anim { animation: float 4s ease-in-out infinite; }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        .fade-in-up { animation: fadeInUp 0.8s ease forwards; }
+        .fade-in-up-delay { animation: fadeInUp 0.8s ease 0.2s forwards; opacity: 0; }
+        .fade-in-up-delay2 { animation: fadeInUp 0.8s ease 0.4s forwards; opacity: 0; }
+        .fade-in-up-delay3 { animation: fadeInUp 0.8s ease 0.6s forwards; opacity: 0; }
+    </style>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#0f0f0f] text-white font-['Inter',sans-serif] min-h-screen relative overflow-hidden">
+
+    <!-- Background Pattern -->
+    <div class="absolute inset-0 opacity-5">
+        <div class="absolute top-20 left-20 w-72 h-72 bg-[#c9a96e] rounded-full blur-[150px]"></div>
+        <div class="absolute bottom-20 right-20 w-96 h-96 bg-[#c9a96e] rounded-full blur-[200px]"></div>
+    </div>
+
+    <!-- Navbar Container -->
+    <div id="navbar-container"></div>
+
+    <main class="min-h-screen flex items-center justify-center px-6 relative z-10">
+        <div class="text-center max-w-2xl">
+            <!-- Floating Fashion Icon -->
+            <div class="fade-in-up mb-8">
+                <svg class="w-16 h-16 mx-auto text-[#c9a96e]/30 float-anim" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+            </div>
+
+            <!-- 404 Number -->
+            <h1 class="font-playfair text-[8rem] sm:text-[10rem] md:text-[14rem] font-bold leading-none text-transparent bg-clip-text bg-gradient-to-b from-[#c9a96e]/40 to-[#c9a96e]/5 select-none fade-in-up">
+                404
+            </h1>
+
+            <!-- Heading -->
+            <h2 class="font-playfair text-3xl sm:text-4xl md:text-5xl font-bold -mt-12 md:-mt-16 mb-6 fade-in-up-delay">
+                Page Not Found
+            </h2>
+
+            <!-- Description -->
+            <p class="text-gray-400 text-base md:text-lg max-w-md mx-auto mb-10 leading-relaxed fade-in-up-delay">
+                The page you're looking for doesn't exist or has been moved to a new location. Let's get you back to discovering our latest collections.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 fade-in-up-delay2">
+                <a href="index.html" class="inline-flex items-center gap-2 bg-[#c9a96e] text-[#0f0f0f] px-10 py-4 rounded-full font-semibold hover:bg-[#b8943f] transition-all duration-300 tracking-wider uppercase text-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                    Back to Home
+                </a>
+                <a href="shop.html" class="inline-flex items-center gap-2 border border-white/20 text-white px-10 py-4 rounded-full font-semibold hover:bg-white hover:text-[#0f0f0f] transition-all duration-300 tracking-wider uppercase text-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+                    Shop Now
+                </a>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="mt-16 fade-in-up-delay3">
+                <p class="text-gray-600 text-xs uppercase tracking-widest mb-4">Or explore these pages</p>
+                <div class="flex flex-wrap items-center justify-center gap-4 text-sm">
+                    <a href="collections.html" class="text-gray-400 hover:text-[#c9a96e] transition-colors border-b border-gray-700 hover:border-[#c9a96e] pb-0.5">Collections</a>
+                    <span class="text-gray-700">|</span>
+                    <a href="new-arrivals.html" class="text-gray-400 hover:text-[#c9a96e] transition-colors border-b border-gray-700 hover:border-[#c9a96e] pb-0.5">New Arrivals</a>
+                    <span class="text-gray-700">|</span>
+                    <a href="sale.html" class="text-gray-400 hover:text-[#c9a96e] transition-colors border-b border-gray-700 hover:border-[#c9a96e] pb-0.5">Sale</a>
+                    <span class="text-gray-700">|</span>
+                    <a href="contact.html" class="text-gray-400 hover:text-[#c9a96e] transition-colors border-b border-gray-700 hover:border-[#c9a96e] pb-0.5">Contact</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/navbar.js"></script>
+    <script src="js/footer.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        renderNavbar('');
+    </script>
+</body>
+</html>

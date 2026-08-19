@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>CrÃ¨me FaÃ§on | Premium Fashion Store</title>
+  <link rel="shortcut icon" href="images/logo.jpg" type="image/x-icon">
+  <meta name="description"
+    content="Discover the latest trends in men's, women's, and kids' fashion. Shop premium clothing, accessories, and footwear at CrÃ¨me FaÃ§on.">
+  <meta name="keywords"
+    content="fashion boutique, premium clothing, men's fashion, women's fashion, kids collection, accessories, online shopping">
+  <meta name="author" content="CrÃ¨me FaÃ§on">
+  <meta property="og:title" content="CrÃ¨me FaÃ§on | Premium Fashion Store">
+  <meta property="og:description" content="Discover the latest trends in men's, women's, and kids' fashion.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="tailwindcss.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+
+        extend: {
+          fontFamily: {
+            playfair: ['Playfair Display', 'serif'],
+            cormorant: ['Cormorant Garamond', 'serif'],
+          },
+          colors: {
+            gold: '#c9a96e',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-white dark:bg-[#0f0f0f] font-['Inter',sans-serif]">
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="bg-[#1a1a1a] py-2.5 relative z-[60]">
+    <div class="max-w-[1400px] mx-auto px-6 flex items-center justify-center gap-3">
+      <svg class="w-4 h-4 text-gold flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+      </svg>
+      <p class="text-white text-xs sm:text-sm tracking-wider text-center">
+        <span class="text-gold font-semibold">FREE SHIPPING</span> on all orders over &mdash; Use code <span
+          class="text-gold font-semibold">STYLE25</span> for 25% off your first order
+      </p>
+      <svg class="w-4 h-4 text-gold flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+      </svg>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <div id="navbar"></div>
+
+  <main>
+    <!-- SECTION 1: HERO SLIDER -->
+    <header id="heroSlider" class="relative w-full h-[85vh] md:h-screen overflow-hidden">
+      <div class="hero-slide active" data-slide="0">
+        <img src="images/home1-1.jpg" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-black/30"></div>
+        <div class="absolute inset-0 flex items-center justify-center">
+          <div class="max-w-[1400px] mx-auto px-6 w-full">
+            <div class="max-w-2xl mx-auto text-center">
+              <span class="inline-block text-gold text-sm tracking-[0.3em] uppercase mb-4 fade-up">New Season
+                2026</span>
+              <h1
+                class="font-playfair text-5xl sm:text-6xl lg:text-7xl xl:text-8xl text-white leading-[1.05] mb-6 fade-up"
+                style="transition-delay:0.1s">Redefine Your <span class="italic text-gold">Style</span></h1>
+              <p class="font-cormorant text-xl sm:text-2xl text-white/100 mb-8 max-w-lg mx-auto leading-relaxed fade-up"
+                style="transition-delay:0.2s">Curated collections that blend timeless elegance with contemporary
+                fashion. Discover pieces that speak to your unique identity.</p>
+              <div class="flex flex-wrap justify-center gap-4 fade-up" style="transition-delay:0.3s">
+                <a href="shop.html" class="btn-gold"><span>Shop Collection</span></a>
+                <a href="lookbook.html"
+                  class="btn-secondary border-white text-white hover:bg-white hover:text-[#1a1a1a]"><span>Lookbook</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" data-slide="1">
+        <img src="images/home1-2.jpg" alt="Elegant women fashion" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-black/30"></div>
+        <div class="absolute inset-0 flex items-center justify-center">
+          <div class="max-w-[1400px] mx-auto px-6 w-full">
+            <div class="max-w-2xl mx-auto text-center">
+              <span class="inline-block text-gold text-sm tracking-[0.3em] uppercase mb-4">Exclusive Edit</span>
+              <h1 class="font-playfair text-5xl sm:text-6xl lg:text-7xl xl:text-8xl text-white leading-[1.05] mb-6">
+                Effortless <span class="italic text-gold">Elegance</span></h1>
+              <p class="font-cormorant text-xl sm:text-2xl text-white/100 mb-8 max-w-lg mx-auto leading-relaxed">From
+                boardroom to brunch, discover versatile pieces crafted for the modern woman who embraces sophistication
+                in every moment.</p>
+              <div class="flex flex-wrap justify-center gap-4">
+                <a href="shop.html" class="btn-gold"><span>Women's Wear</span></a>
+                <a href="shop.html"
+                  class="btn-secondary border-white text-white hover:bg-white hover:text-[#1a1a1a]"><span>See
+                    More</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" data-slide="2">
+        <img src="images/home1-3.jpg" alt="Stylish accessories" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-black/30"></div>
+        <div class="absolute inset-0 flex items-center justify-center">
+          <div class="max-w-[1400px] mx-auto px-6 w-full">
+            <div class="max-w-2xl mx-auto text-center">
+              <span class="inline-block text-gold text-sm tracking-[0.3em] uppercase mb-4">Limited Edition</span>
+              <h1 class="font-playfair text-5xl sm:text-6xl lg:text-7xl xl:text-8xl text-white leading-[1.05] mb-6">Bold
+                <span class="italic text-gold">Accessories</span>
+              </h1>
+              <p class="font-cormorant text-xl sm:text-2xl text-white/100 mb-8 max-w-lg mx-auto leading-relaxed">Complete
+                every look with our handpicked selection of accessories. Statement pieces designed to leave a lasting
+                impression.</p>
+              <div class="flex flex-wrap justify-center gap-4">
+                <a href="shop.html" class="btn-gold"><span>Shop Accessories</span></a>
+                <a href="shop.html"
+                  class="btn-secondary border-white text-white hover:bg-white hover:text-[#1a1a1a]"><span>View
+                    Styles</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="absolute bottom-10 left-0 right-0 z-10 flex justify-center gap-3" id="sliderDots">
+        <button data-dot="0" class="w-10 h-1 bg-white rounded-full transition-all duration-300"></button>
+        <button data-dot="1" class="w-10 h-1 bg-white/40 rounded-full transition-all duration-300"></button>
+        <button data-dot="2" class="w-10 h-1 bg-white/40 rounded-full transition-all duration-300"></button>
+      </div>
+      <button id="prevSlide"
+        class="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 z-10 w-12 h-12 border border-white/30 rounded-full flex items-center justify-center text-white hover:bg-white/10 transition-colors duration-300">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+        </svg>
+      </button>
+      <button id="nextSlide"
+        class="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 z-10 w-12 h-12 border border-white/30 rounded-full flex items-center justify-center text-white hover:bg-white/10 transition-colors duration-300">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+        </svg>
+      </button>
+    </header>
+
+    <!-- SECTION 2: FEATURED CATEGORIES -->
+    <section class="py-20 lg:py-28 bg-white dark:bg-[#0f0f0f]">
+      <div class="max-w-[1400px] mx-auto px-6">
+        <div class="text-center mb-16 fade-up">
+          <span class="text-gold text-sm tracking-[0.3em] uppercase font-semibold">Browse By</span>
+          <h2 class="font-playfair text-4xl md:text-5xl lg:text-6xl text-gray-900 dark:text-white mt-3 mb-4">Featured
+            Categories</h2>
+          <p class="font-cormorant text-xl text-gray-700 dark:text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
+            Explore our carefully
+            curated collections designed to match every occasion and personal style.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <a href="shop.html" class="category-card relative rounded-xl overflow-hidden h-[420px] cursor-pointer fade-up"
+            style="transition-delay:0s">
+            <img src="images/home1-4.jpg" alt="Men's Fashion" class="w-full h-full object-cover">
+            <div
+              class="absolute inset-0 z-10 bg-black/50 dark:bg-black/10 bg-gradient-to-t from-black/90 via-black/60 dark:from-black/60 dark:via-black/20 to-transparent transition-all duration-300 group-hover:bg-black/60 dark:group-hover:bg-black/20">
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+              <h3 class="font-playfair text-2xl text-white mb-1">Men's Fashion</h3>
+              <p class="font-cormorant text-white/70 text-lg">248 Items</p>
+              <div class="w-12 h-0.5 bg-gold mt-3 transition-all duration-300"></div>
+            </div>
+          </a>
+          <a href="shop.html" class="category-card relative rounded-xl overflow-hidden h-[420px] cursor-pointer fade-up"
+            style="transition-delay:0.1s">
+            <img src="images/home1-5.jpg" alt="Women's Fashion" class="w-full h-full object-cover">
+            <div
+              class="absolute inset-0 z-10 bg-black/50 dark:bg-black/10 bg-gradient-to-t from-black/90 via-black/60 dark:from-black/60 dark:via-black/20 to-transparent transition-all duration-300 group-hover:bg-black/60 dark:group-hover:bg-black/20">
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+              <h3 class="font-playfair text-2xl text-white mb-1">Women's Fashion</h3>
+              <p class="font-cormorant text-white/70 text-lg">385 Items</p>
+              <div class="w-12 h-0.5 bg-gold mt-3 transition-all duration-300"></div>
+            </div>
+          </a>
+          <a href="shop.html" class="category-card relative rounded-xl overflow-hidden h-[420px] cursor-pointer fade-up"
+            style="transition-delay:0.2s">
+            <img src="images/home1-6.jpg" alt="Kids Collection" class="w-full h-full object-cover">
+            <div
+              class="absolute inset-0 z-10 bg-black/50 dark:bg-black/10 bg-gradient-to-t from-black/90 via-black/60 dark:from-black/60 dark:via-black/20 to-transparent transition-all duration-300 group-hover:bg-black/60 dark:group-hover:bg-black/20">
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+              <h3 class="font-playfair text-2xl text-white mb-1">Kids Collection</h3>
+              <p class="font-cormorant text-white/70 text-lg">164 Items</p>
+              <div class="w-12 h-0.5 bg-gold mt-3 transition-all duration-300"></div>
+            </div>
+          </a>
+          <a href="shop.html" class="category-card relative rounded-xl overflow-hidden h-[420px] cursor-pointer fade-up"
+            style="transition-delay:0.3s">
+            <img src="images/home1-7.jpg" alt="Accessories" class="w-full h-full object-cover">
+            <div
+              class="absolute inset-0 z-10 bg-black/50 dark:bg-black/10 bg-gradient-to-t from-black/90 via-black/60 dark:from-black/60 dark:via-black/20 to-transparent transition-all duration-300 group-hover:bg-black/60 dark:group-hover:bg-black/20">
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+              <h3 class="font-playfair text-2xl text-white mb-1">Accessories</h3>
+              <p class="font-cormorant text-white/70 text-lg">312 Items</p>
+              <div class="w-12 h-0.5 bg-gold mt-3 transition-all duration-300"></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: NEW ARRIVINGS -->
+    <section class="py-20 lg:py-28 bg-[#f7f7f7] dark:bg-[#1a1a1a]">
+      <div class="max-w-[1400px] mx-auto px-6">
+        <div class="flex flex-col sm:flex-row items-start sm:items-end justify-between mb-16 fade-up">
+          <div>
+            <span class="text-gold text-sm tracking-[0.3em] uppercase font-semibold">Just In</span>
+            <h2 class="font-playfair text-4xl md:text-5xl lg:text-6xl text-gray-900 dark:text-white mt-3 mb-4">New
+              Arrivals</h2>
+            <p class="font-cormorant text-xl text-gray-700 dark:text-gray-400">Fresh styles that just hit the shelves
+              this week.</p>
+          </div>
+          <a href="new-arrivals.html"
+            class="mt-6 sm:mt-0 text-gold hover:text-gold-dark text-sm tracking-wider uppercase flex items-center gap-2 transition-colors duration-300 font-semibold">
+            View All
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
+          <!-- Product 1 -->
+          <div
+            class="product-card group relative bg-white dark:bg-[#262626] rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 fade-up"
+            style="transition-delay:0s">
+            <div class="relative overflow-hidden">
+              <img src="images/home1-8.jpg" alt="Tailored Wool Overcoat"
+                class="w-full h-[340px] object-cover transition-transform duration-500">
+              <div
+                class="absolute inset-0 bg-black/40 pointer-events-none transition-colors duration-300 group-hover:bg-black/60 z-0">
+              </div>
+              <div class="product-actions absolute right-3 top-3 flex flex-col gap-2 z-10">
+                <button
+                  class="w-9 h-9 bg-white dark:bg-gray-800 rounded-full flex items-center justify-center shadow-md hover:bg-gold hover:text-white transition-all duration-300"
+                  title="Add to Wishlist"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                  </svg></button>
+                <button
+                  class="w-9 h-9 bg-white dark:bg-gray-800 rounded-full flex items-center justify-center shadow-md hover:bg-gold hover:text-white transition-all duration-300"
+                  title="Quick View"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                  </svg></button>
+                <button
+                  class="w-9 h-9 bg-white dark:bg-gray-800 rounded-full flex items-center justify-center shadow-md hover:bg-gold hover:text-white transition-all duration-300"
+                  title="Add to Cart"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 100 4 2 2 0 000-4z" />
+                  </svg></button>
+              </div>
+              <span
+                class="absolute top-3 left-3 bg-gold text-white text-xs font-bold tracking-wider uppercase px-3 py-1 z-10">New</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-playfair text-lg text-gray-900 dark:text-white mb-2 leading-tight">Tailored Wool Overcoat
+              </h3>
+              <div class="flex items-center gap-1 mb-3">
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <span class="text-gray-500 dark:text-gray-600 dark:text-gray-400 text-xs ml-1">(48)</span>
+              </div>
+              <div class="flex items-center gap-3 mb-4">
+                <span class="text-gray-900 dark:text-white font-semibold text-lg">899</span>
+                <span class="text-gray-500 dark:text-gray-400 line-through text-sm">699</span>
+              </div>
+              <div class="flex gap-2">
+                <button
+                  class="flex-1 border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white py-2.5 text-xs font-semibold tracking-wider uppercase hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 rounded-lg">Add
+                  to Cart</button>
+                <button
+                  class="border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white px-4 py-2.5 rounded-lg hover:bg-gray-900 hover:text-white transition-all duration-300"><svg
+                    class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                  </svg></button>
+              </div>
+            </div>
+          </div>
+          <!-- Product 2 -->
+          <div
+            class="product-card group relative bg-white dark:bg-[#262626] rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 fade-up"
+            style="transition-delay:0.1s">
+            <div class="relative overflow-hidden">
+              <img src="images/home1-9.jpg" alt="Silk Wrap Dress"
+                class="w-full h-[340px] object-cover transition-transform duration-500">
+              <div
+                class="absolute inset-0 bg-black/40 pointer-events-none transition-colors duration-300 group-hover:bg-black/60 z-0">
+              </div>
+              <div class="product-actions absolute right-3 top-3 flex flex-col gap-2 z-10">
+                <button
+                  class="w-9 h-9 bg-white dark:bg-gray-800 rounded-full flex items-center justify-center shadow-md hover:bg-gold hover:text-white transition-all duration-300"
+                  title="Add to Wishlist"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                  </svg></button>
+                <button
+                  class="w-9 h-9 bg-white dark:bg-gray-800 rounded-full flex items-center justify-center shadow-md hover:bg-gold hover:text-white transition-all duration-300"
+                  title="Quick View"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                  </svg></button>
+                <button
+                  class="w-9 h-9 bg-white dark:bg-gray-800 rounded-full flex items-center justify-center shadow-md hover:bg-gold hover:text-white transition-all duration-300"
+                  title="Add to Cart"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 100 4 2 2 0 000-4z" />
+                  </svg></button>
+              </div>
+              <span
+                class="absolute top-3 left-3 bg-gray-900 dark:bg-white dark:text-gray-900 text-white text-xs font-bold tracking-wider uppercase px-3 py-1 z-10">Trending</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-playfair text-lg text-gray-900 dark:text-white mb-2 leading-tight">Silk Wrap Dress</h3>
+              <div class="flex items-center gap-1 mb-3">
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="w-4 h-4 text-gray-300" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <span class="text-gray-500 dark:text-gray-600 dark:text-gray-400 text-xs ml-1">(32)</span>
+              </div>
+              <div class="flex items-center gap-3 mb-4">
+                <span class="text-gray-900 dark:text-white font-semibold text-lg">.00</span>
+                <span class="text-gray-500 dark:text-gray-400 line-through text-sm">.00</span>
+              </div>
+              <div class="flex gap-2">
+                <button
+                  class="flex-1 border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white py-2.5 text-xs font-semibold tracking-wider uppercase hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 rounded-lg">Add
+                  to Cart</button>
+                <button
+                  class="border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white px-4 py-2.5 rounded-lg hover:bg-gray-900 hover:text-white transition-all duration-300"><svg
+                    class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                  </svg></button>
+              </div>
+            </div>
+          </div>
+          <!-- Product 3 -->
+          <div
+            class="product-card group relative bg-white dark:bg-[#262626] rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 fade-up"
+            style="transition-delay:0.2s">
+            <div class="relative overflow-hidden">
+              <img src="images/home1-10.jpg" alt="Classic Double-Breasted Blazer"
+                class="w-full h-[340px] object-cover transition-transform duration-500">
+              <div
+                class="absolute inset-0 bg-black/40 pointer-events-none transition-colors duration-300 group-hover:bg-black/60 z-0">
+              </div>
+              <div class="product-actions absolute right-3 top-3 flex flex-col gap-2 z-10">
+                <button
+                  class="w-9 h-9 bg-white dark:bg-gray-800 rounded-full flex items-center justify-center shadow-md hover:bg-gold hover:text-white transition-all duration-300"
+                  title="Add to Wishlist"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                  </svg></button>
+                <button
+                  class="w-9 h-9 bg-white dark:bg-gray-800 rounded-full flex items-center justify-center shadow-md hover:bg-gold hover:text-white transition-all duration-300"
+                  title="Quick View"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                  </svg></button>
+                <button
+                  class="w-9 h-9 bg-white dark:bg-gray-800 rounded-full flex items-center justify-center shadow-md hover:bg-gold hover:text-white transition-all duration-300"
+                  title="Add to Cart"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 100 4 2 2 0 000-4z" />
+                  </svg></button>
+              </div>
+              <span
+                class="absolute top-3 left-3 bg-gold text-white text-xs font-bold tracking-wider uppercase px-3 py-1 z-10">New</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-playfair text-lg text-gray-900 dark:text-white mb-2 leading-tight">Classic Double-Breasted
+                Blazer</h3>
+              <div class="flex items-center gap-1 mb-3">
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <span class="text-gray-500 dark:text-gray-600 dark:text-gray-400 text-xs ml-1">(56)</span>
+              </div>
+              <div class="flex items-center gap-3 mb-4">
+                <span class="text-gray-900 dark:text-white font-semibold text-lg">.00</span>
+              </div>
+              <div class="flex gap-2">
+                <button
+                  class="flex-1 border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white py-2.5 text-xs font-semibold tracking-wider uppercase hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 rounded-lg">Add
+                  to Cart</button>
+                <button
+                  class="border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white px-4 py-2.5 rounded-lg hover:bg-gray-900 hover:text-white transition-all duration-300"><svg
+                    class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                  </svg></button>
+              </div>
+            </div>
+          </div>
+          <!-- Product 4 -->
+          <div
+            class="product-card group relative bg-white dark:bg-[#262626] rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 fade-up"
+            style="transition-delay:0.3s">
+            <div class="relative overflow-hidden">
+              <img src="images/home1-11.jpg" alt="Italian Leather Crossbody Bag"
+                class="w-full h-[340px] object-cover transition-transform duration-500">
+              <div
+                class="absolute inset-0 bg-black/40 pointer-events-none transition-colors duration-300 group-hover:bg-black/60 z-0">
+              </div>
+              <div class="product-actions absolute right-3 top-3 flex flex-col gap-2 z-10">
+                <button
+                  class="w-9 h-9 bg-white dark:bg-gray-800 rounded-full flex items-center justify-center shadow-md hover:bg-gold hover:text-white transition-all duration-300"
+                  title="Add to Wishlist"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                  </svg></button>
+                <button
+                  class="w-9 h-9 bg-white dark:bg-gray-800 rounded-full flex items-center justify-center shadow-md hover:bg-gold hover:text-white transition-all duration-300"
+                  title="Quick View"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                  </svg></button>
+                <button
+                  class="w-9 h-9 bg-white dark:bg-gray-800 rounded-full flex items-center justify-center shadow-md hover:bg-gold hover:text-white transition-all duration-300"
+                  title="Add to Cart"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 100 4 2 2 0 000-4z" />
+                  </svg></button>
+              </div>
+              <span
+                class="absolute top-3 left-3 bg-gray-900 dark:bg-white dark:text-gray-900 text-white text-xs font-bold tracking-wider uppercase px-3 py-1 z-10">Trending</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-playfair text-lg text-gray-900 dark:text-white mb-2 leading-tight">Italian Leather
+                Crossbody Bag</h3>
+              <div class="flex items-center gap-1 mb-3">
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="w-4 h-4 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="w-4 h-4 text-gray-300" viewBox="0 0 20 20" fill="currentColor">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <span class="text-gray-500 dark:text-gray-600 dark:text-gray-400 text-xs ml-1">(21)</span>
+              </div>
+              <div class="flex items-center gap-3 mb-4">
+                <span class="text-gray-900 dark:text-white font-semibold text-lg">.00</span>
+                <span class="text-gray-500 dark:text-gray-400 line-through text-sm">.00</span>
+              </div>
+              <div class="flex gap-2">
+                <button
+                  class="flex-1 border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white py-2.5 text-xs font-semibold tracking-wider uppercase hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 rounded-lg">Add
+                  to Cart</button>
+                <button
+                  class="border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white px-4 py-2.5 rounded-lg hover:bg-gray-900 hover:text-white transition-all duration-300"><svg
+                    class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                  </svg></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: TRENDING COLLECTIONS -->
+    <section class="py-20 lg:py-28 bg-white dark:bg-[#0f0f0f]">
+      <div class="max-w-[1400px] mx-auto px-6">
+        <div class="text-center mb-16 fade-up">
+          <span class="text-gold text-sm tracking-[0.3em] uppercase font-semibold">Curated For You</span>
+          <h2 class="font-playfair text-4xl md:text-5xl lg:text-6xl text-gray-900 dark:text-white mt-3 mb-4">Trending
+            Collections</h2>
+          <p class="font-cormorant text-xl text-gray-700 dark:text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
+            Explore our most popular
+            curated collections, each telling a unique story of style and sophistication.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="collection-card relative rounded-xl overflow-hidden h-[500px] cursor-pointer group scale-in"
+            style="transition-delay:0s">
+            <img src="images/home1-12.jpg" alt="Summer Essentials" class="w-full h-full object-cover">
+            <div
+              class="absolute inset-0 z-10 bg-black/50 dark:bg-black/10 bg-gradient-to-t from-black/90 via-black/60 dark:from-black/60 dark:via-black/20 to-transparent transition-all duration-300 group-hover:bg-black/60 dark:group-hover:bg-black/20">
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 p-8 z-20">
+              <h3 class="font-playfair text-3xl text-white mb-2">Summer Essentials</h3>
+              <p class="font-cormorant text-white/70 text-lg mb-5">Lightweight fabrics and breezy silhouettes for the
+                warm season ahead.</p>
+              <a href="shop.html"
+                class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/30 text-white px-6 py-3 text-sm font-semibold tracking-wider uppercase hover:bg-gold hover:border-gold hover:text-white transition-all duration-300">Explore
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg></a>
+            </div>
+          </div>
+          <div class="collection-card relative rounded-xl overflow-hidden h-[500px] cursor-pointer group scale-in"
+            style="transition-delay:0.1s">
+            <img src="images/home1-13.jpg" alt="Urban Streetwear" class="w-full h-full object-cover">
+            <div
+              class="absolute inset-0 z-10 bg-black/50 dark:bg-black/10 bg-gradient-to-t from-black/90 via-black/60 dark:from-black/60 dark:via-black/20 to-transparent transition-all duration-300 group-hover:bg-black/60 dark:group-hover:bg-black/20">
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 p-8 z-20">
+              <h3 class="font-playfair text-3xl text-white mb-2">Urban Streetwear</h3>
+              <p class="font-cormorant text-white/70 text-lg mb-5">Bold prints and contemporary cuts inspired by
+                metropolitan street culture.</p>
+              <a href="shop.html"
+                class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/30 text-white px-6 py-3 text-sm font-semibold tracking-wider uppercase hover:bg-gold hover:border-gold hover:text-white transition-all duration-300">Explore
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg></a>
+            </div>
+          </div>
+          <div class="collection-card relative rounded-xl overflow-hidden h-[500px] cursor-pointer group scale-in"
+            style="transition-delay:0.2s">
+            <img src="images/home1-14.jpg" alt="Evening Glamour" class="w-full h-full object-cover">
+            <div
+              class="absolute inset-0 z-10 bg-black/50 dark:bg-black/10 bg-gradient-to-t from-black/90 via-black/60 dark:from-black/60 dark:via-black/20 to-transparent transition-all duration-300 group-hover:bg-black/60 dark:group-hover:bg-black/20">
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 p-8 z-20">
+              <h3 class="font-playfair text-3xl text-white mb-2">Evening Glamour</h3>
+              <p class="font-cormorant text-white/70 text-lg mb-5">Luxurious evening wear designed to make a statement
+                at every occasion.</p>
+              <a href="shop.html"
+                class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/30 text-white px-6 py-3 text-sm font-semibold tracking-wider uppercase hover:bg-gold hover:border-gold hover:text-white transition-all duration-300">Explore
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: WHY CHOOSE US -->
+    <section class="py-20 lg:py-28 bg-gray-50 dark:bg-[#1a1a1a]">
+      <div class="max-w-[1400px] mx-auto px-6">
+        <div class="text-center mb-16 fade-up">
+          <span class="text-gold text-sm tracking-[0.3em] uppercase font-semibold">Our Promise</span>
+          <h2 class="font-playfair text-4xl md:text-5xl lg:text-6xl text-[#1a1a1a] dark:text-white mt-3 mb-4">Why Choose
+            Us</h2>
+          <p class="font-cormorant text-xl text-black dark:text-gray-400 max-w-2xl mx-auto">We are committed to
+            delivering an
+            exceptional shopping experience from start to finish.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="text-center p-8 fade-up" style="transition-delay:0s">
+            <div class="w-16 h-16 mx-auto mb-6 border border-gold/30 rounded-full flex items-center justify-center">
+              <svg class="w-7 h-7 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                  d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+              </svg>
+            </div>
+            <h3 class="font-playfair text-xl text-[#1a1a1a] dark:text-white mb-3">Premium Quality</h3>
+            <p class="font-cormorant text-black dark:text-gray-400 text-lg leading-relaxed">Every garment is crafted
+              from the finest
+              materials, ensuring durability and comfort that exceeds expectations.</p>
+          </div>
+          <div class="text-center p-8 fade-up" style="transition-delay:0.1s">
+            <div class="w-16 h-16 mx-auto mb-6 border border-gold/30 rounded-full flex items-center justify-center">
+              <svg class="w-7 h-7 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                  d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+              </svg>
+            </div>
+            <h3 class="font-playfair text-xl text-[#1a1a1a] dark:text-white mb-3">Latest Trends</h3>
+            <p class="font-cormorant text-black dark:text-gray-400 text-lg leading-relaxed">Our trend scouts travel
+              the globe to bring
+              you the most current and upcoming fashion movements.</p>
+          </div>
+          <div class="text-center p-8 fade-up" style="transition-delay:0.2s">
+            <div class="w-16 h-16 mx-auto mb-6 border border-gold/30 rounded-full flex items-center justify-center">
+              <svg class="w-7 h-7 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                  d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="font-playfair text-xl text-[#1a1a1a] dark:text-white mb-3">Affordable Luxury</h3>
+            <p class="font-cormorant text-black dark:text-gray-400 text-lg leading-relaxed">High-end fashion does not
+              have to come with
+              a high-end price tag. We make luxury accessible to everyone.</p>
+          </div>
+          <div class="text-center p-8 fade-up" style="transition-delay:0.3s">
+            <div class="w-16 h-16 mx-auto mb-6 border border-gold/30 rounded-full flex items-center justify-center">
+              <svg class="w-7 h-7 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                  d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+              </svg>
+            </div>
+            <h3 class="font-playfair text-xl text-[#1a1a1a] dark:text-white mb-3">Secure Shopping</h3>
+            <p class="font-cormorant text-black dark:text-gray-400 text-lg leading-relaxed">Shop with confidence
+              using our encrypted
+              checkout process and trusted payment partners worldwide.</p>
+          </div>
+          <div class="text-center p-8 fade-up" style="transition-delay:0.4s">
+            <div class="w-16 h-16 mx-auto mb-6 border border-gold/30 rounded-full flex items-center justify-center">
+              <svg class="w-7 h-7 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                  d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <h3 class="font-playfair text-xl text-[#1a1a1a] dark:text-white mb-3">Fast Delivery</h3>
+            <p class="font-cormorant text-black dark:text-gray-400 text-lg leading-relaxed">Same-day dispatch on
+              orders placed before 2
+              PM. Your new wardrobe arrives at your doorstep in no time.</p>
+          </div>
+          <div class="text-center p-8 fade-up" style="transition-delay:0.5s">
+            <div class="w-16 h-16 mx-auto mb-6 border border-gold/30 rounded-full flex items-center justify-center">
+              <svg class="w-7 h-7 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                  d="M16 15v-1a4 4 0 00-4-4H8m0 0l3 3m-3-3l3-3m9 14V5a2 2 0 00-2-2H6a2 2 0 00-2 2v16l4-2 4 2 4-2 4 2z" />
+              </svg>
+            </div>
+            <h3 class="font-playfair text-xl text-[#1a1a1a] dark:text-white mb-3">Easy Returns</h3>
+            <p class="font-cormorant text-black dark:text-gray-400 text-lg leading-relaxed">Not satisfied? Enjoy
+              hassle-free 30-day
+              returns with prepaid shipping labels included in every order.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: CUSTOMER TESTIMONIALS -->
+    <section class="py-20 lg:py-28 bg-[#f7f7f7] dark:bg-[#1a1a1a] overflow-hidden">
+      <div class="max-w-[1400px] mx-auto px-6">
+        <div class="text-center mb-16 fade-up">
+          <span class="text-gold text-sm tracking-[0.3em] uppercase font-semibold">What They Say</span>
+          <h2 class="font-playfair text-4xl md:text-5xl lg:text-6xl text-gray-900 dark:text-white mt-3 mb-4">Customer
+            Stories</h2>
+          <p class="font-cormorant text-xl text-gray-700 dark:text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">Real
+            reviews from our
+            beloved customers who have experienced the CrÃ¨me FaÃ§on difference.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="bg-white dark:bg-[#262626] rounded-xl p-8 shadow-sm hover:shadow-lg transition-shadow duration-300 fade-left"
+            style="transition-delay:0s">
+            <div class="flex items-center gap-1 mb-6">
+              <svg class="w-5 h-5 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="w-5 h-5 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="w-5 h-5 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="w-5 h-5 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="w-5 h-5 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+            </div>
+            <blockquote class="font-cormorant text-lg text-gray-700 dark:text-gray-400 leading-relaxed mb-8 italic">"I
+              have been shopping here for over a year now and the quality is consistently outstanding. The tailored
+              blazer I purchased received so many compliments. Truly a gem of a boutique."</blockquote>
+            <div class="flex items-center gap-4">
+              <img src="images/home1-15.jpg" alt="Sarah Mitchell"
+                class="w-12 h-12 rounded-full object-cover border-2 border-gold">
+              <div>
+                <p class="font-semibold text-gray-900 dark:text-white text-sm">Sarah Mitchell</p>
+                <p class="text-gray-600 dark:text-gray-400 text-xs">Fashion Enthusiast, NYC</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-white dark:bg-[#262626] rounded-xl p-8 shadow-sm hover:shadow-lg transition-shadow duration-300 fade-up"
+            style="transition-delay:0.1s">
+            <div class="flex items-center gap-1 mb-6">
+              <svg class="w-5 h-5 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="w-5 h-5 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="w-5 h-5 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="w-5 h-5 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="w-5 h-5 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+            </div>
+            <blockquote class="font-cormorant text-lg text-gray-700 dark:text-gray-400 leading-relaxed mb-8 italic">
+              "Fast shipping, beautiful packaging, and the clothes fit perfectly. The customer service team went above
+              and beyond when I needed a size exchange. Will definitely shop here again."</blockquote>
+            <div class="flex items-center gap-4">
+              <img src="images/home1-16.jpg" alt="James Rodriguez"
+                class="w-12 h-12 rounded-full object-cover border-2 border-gold">
+              <div>
+                <p class="font-semibold text-gray-900 dark:text-white text-sm">James Rodriguez</p>
+                <p class="text-gray-600 dark:text-gray-400 text-xs">Business Executive, LA</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-white dark:bg-[#262626] rounded-xl p-8 shadow-sm hover:shadow-lg transition-shadow duration-300 fade-right"
+            style="transition-delay:0.2s">
+            <div class="flex items-center gap-1 mb-6">
+              <svg class="w-5 h-5 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="w-5 h-5 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="w-5 h-5 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="w-5 h-5 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+              <svg class="w-5 h-5 text-gold" viewBox="0 0 20 20" fill="currentColor">
+                <path
+                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+            </div>
+            <blockquote class="font-cormorant text-lg text-gray-700 dark:text-gray-400 leading-relaxed mb-8 italic">"The
+              attention to detail in every piece is remarkable. I bought the silk dress for a gala and it exceeded all
+              my expectations. This is now my go-to store for every special occasion."</blockquote>
+            <div class="flex items-center gap-4">
+              <img src="images/home1-17.jpg" alt="Emily Chen"
+                class="w-12 h-12 rounded-full object-cover border-2 border-gold">
+              <div>
+                <p class="font-semibold text-gray-900 dark:text-white text-sm">Emily Chen</p>
+                <p class="text-gray-600 dark:text-gray-400 text-xs">Creative Director, SF</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: INSTAGRAM GALLERY -->
+    <section class="py-20 lg:py-28 bg-white dark:bg-[#0f0f0f]">
+      <div class="max-w-[1400px] mx-auto px-6">
+        <div class="text-center mb-16 fade-up">
+          <span class="text-gold text-sm tracking-[0.3em] uppercase font-semibold">@clothingboutique</span>
+          <h2 class="font-playfair text-4xl md:text-5xl lg:text-6xl text-gray-900 dark:text-white mt-3 mb-4">Instagram
+            Gallery</h2>
+          <p class="font-cormorant text-xl text-gray-700 dark:text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">Follow
+            us for daily style
+            inspiration and exclusive behind-the-scenes content.</p>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+          <div class="insta-item relative aspect-square rounded-lg overflow-hidden cursor-pointer fade-up"
+            style="transition-delay:0s">
+            <img src="images/home1-18.jpg" alt="Instagram post" class="w-full h-full object-cover">
+            <div class="insta-overlay absolute inset-0 z-10 flex items-center justify-center">
+              <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </div>
+          </div>
+          <div class="insta-item relative aspect-square rounded-lg overflow-hidden cursor-pointer fade-up"
+            style="transition-delay:0.05s">
+            <img src="images/home1-19.jpg" alt="Instagram post" class="w-full h-full object-cover">
+            <div class="insta-overlay absolute inset-0 z-10 flex items-center justify-center">
+              <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </div>
+          </div>
+          <div class="insta-item relative aspect-square rounded-lg overflow-hidden cursor-pointer fade-up"
+            style="transition-delay:0.1s">
+            <img src="images/home1-20.jpg" alt="Instagram post" class="w-full h-full object-cover">
+            <div class="insta-overlay absolute inset-0 z-10 flex items-center justify-center">
+              <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </div>
+          </div>
+          <div class="insta-item relative aspect-square rounded-lg overflow-hidden cursor-pointer fade-up"
+            style="transition-delay:0.15s">
+            <img src="images/home1-21.jpg" alt="Instagram post" class="w-full h-full object-cover">
+            <div class="insta-overlay absolute inset-0 z-10 flex items-center justify-center">
+              <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </div>
+          </div>
+          <div class="insta-item relative aspect-square rounded-lg overflow-hidden cursor-pointer fade-up"
+            style="transition-delay:0.2s">
+            <img src="images/home1-23.jpg" alt="Instagram post" class="w-full h-full object-cover">
+            <div class="insta-overlay absolute inset-0 z-10 flex items-center justify-center">
+              <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </div>
+          </div>
+          <div class="insta-item relative aspect-square rounded-lg overflow-hidden cursor-pointer fade-up"
+            style="transition-delay:0.25s">
+            <img src="images/home1-24.jpg" alt="Instagram post" class="w-full h-full object-cover">
+            <div class="insta-overlay absolute inset-0 z-10 flex items-center justify-center">
+              <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <!-- FOOTER -->
+  <div id="footer"></div>
+
+  <!-- Scroll to Top -->
+  <button id="scroll-top"
+    class="fixed bottom-6 right-6 w-12 h-12 bg-gold text-white rounded-full flex items-center justify-center shadow-lg z-50 opacity-0 invisible transition-all duration-300 hover:bg-gold-dark">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+    </svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="js/navbar.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    renderNavbar('home');
+    renderFooter();
+
+    // Hero Slider
+    (function () {
+      const slides = document.querySelectorAll('.hero-slide');
+      const dots = document.querySelectorAll('#sliderDots button');
+      const prevBtn = document.getElementById('prevSlide');
+      const nextBtn = document.getElementById('nextSlide');
+      let current = 0;
+      let interval;
+
+      function goToSlide(index) {
+        slides[current].classList.remove('active');
+        dots[current].classList.replace('bg-white', 'bg-white/40');
+        current = (index + slides.length) % slides.length;
+        slides[current].classList.add('active');
+        dots[current].classList.replace('bg-white/40', 'bg-white');
+        // Trigger fade-up animations on active slide
+        slides[current].querySelectorAll('.fade-up').forEach(function (el) {
+          el.classList.add('visible');
+        });
+      }
+
+      function startAutoplay() {
+        interval = setInterval(function () { goToSlide(current + 1); }, 5000);
+      }
+
+      function resetAutoplay() {
+        clearInterval(interval);
+        startAutoplay();
+      }
+
+      if (prevBtn) prevBtn.addEventListener('click', function () { goToSlide(current - 1); resetAutoplay(); });
+      if (nextBtn) nextBtn.addEventListener('click', function () { goToSlide(current + 1); resetAutoplay(); });
+      dots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+          goToSlide(parseInt(this.dataset.dot));
+          resetAutoplay();
+        });
+      });
+
+      // Initialize first slide
+      slides[0].querySelectorAll('.fade-up').forEach(function (el) {
+        el.classList.add('visible');
+      });
+      startAutoplay();
+    })();
+  </script>
+</body>
+
+</html>
