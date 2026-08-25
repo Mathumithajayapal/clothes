@@ -40,8 +40,8 @@ function renderNavbar(activePage) {
   <div id="mobileMenu" class="mobile-slide-menu">
     <div class="mobile-slide-header">
       <a href="index.html" class="flex items-center gap-1 flex-shrink-0 min-w-0">
-        <span class="font-playfair text-[40px] font-extrabold dark:text-white tracking-tight">C<span class="text-[#c9a96e]">F</span>B</span>
-        <span class="inline-block text-[12px] uppercase tracking-[5px] font-black text-gray-500 dark:text-gray-400 ml-1 mt-1 whitespace-nowrap">Crème Façon</span>
+        <span class="font-playfair text-[40px] font-extrabold dark:text-white tracking-tight">C<span class="text-[#a0722a]">F</span>B</span>
+        <span class="inline-block text-[12px] uppercase tracking-[5px] font-black text-[#1a1a1a] dark:text-white ml-1 mt-1 whitespace-nowrap">Crème Façon</span>
       </a>
       <button onclick="closeMobileMenu()" class="mobile-close-btn" aria-label="Close menu">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
@@ -134,8 +134,8 @@ function renderNavbar(activePage) {
 
         <!-- Logo (always left) -->
         <a href="index.html" class="flex items-center gap-1 flex-shrink-0 min-w-0">
-          <span class="font-playfair text-[40px] font-extrabold text-gray-900 dark:text-white tracking-tight">C<span class="text-[#c9a96e]">F</span>B</span>
-          <span class="inline-block text-[12px] uppercase tracking-[5px] sm:tracking-[5px] font-black text-gray-500 dark:text-gray-400 ml-1 sm:ml-2 mt-1 whitespace-nowrap">Crème Façon</span>
+          <span class="font-playfair text-[40px] font-extrabold text-[#1a1a1a] dark:text-white tracking-tight">C<span class="text-[#a0722a]">F</span>B</span>
+          <span class="inline-block text-[12px] uppercase tracking-[5px] sm:tracking-[5px] font-black text-[#1a1a1a] dark:text-white ml-1 sm:ml-2 mt-1 whitespace-nowrap">Crème Façon</span>
         </a>
 
         <!-- Desktop Navigation (center) -->
@@ -146,8 +146,8 @@ function renderNavbar(activePage) {
               <svg class="w-3 h-3 transition-transform duration-300 group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
             </button>
             <div class="absolute top-full left-0 mt-2 bg-white dark:bg-[#1a1a1a] shadow-xl rounded-lg py-3 min-w-[180px] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-[1001]">
-              <a href="index.html" class="block px-5 py-2.5 text-sm text-gray-600 dark:text-gray-300 hover:text-[#c9a96e] dark:hover:text-[#c9a96e] hover:bg-gray-50 dark:hover:bg-white/5 transition-all">Home 1</a>
-              <a href="home2.html" class="block px-5 py-2.5 text-sm text-gray-600 dark:text-gray-300 hover:text-[#c9a96e] dark:hover:text-[#c9a96e] hover:bg-gray-50 dark:hover:bg-white/5 transition-all">Home 2</a>
+              <a href="index.html" class="block px-5 py-2.5 text-sm text-[#1a1a1a] dark:text-white hover:text-[#a0722a] dark:hover:text-[#a0722a] hover:bg-gray-50 dark:hover:bg-white/5 transition-all font-medium">Home 1</a>
+              <a href="home2.html" class="block px-5 py-2.5 text-sm text-[#1a1a1a] dark:text-white hover:text-[#a0722a] dark:hover:text-[#a0722a] hover:bg-gray-50 dark:hover:bg-white/5 transition-all font-medium">Home 2</a>
             </div>
           </div>
           <a href="about.html" class="nav-link ${activePage === 'about' ? 'active' : ''}">About</a>
@@ -160,19 +160,25 @@ function renderNavbar(activePage) {
         <!-- Desktop Right Icons -->
         <div class="hidden lg:flex items-center gap-4 flex-shrink-0">
           <!-- Dark Mode Toggle -->
-          <button onclick="toggleDarkMode()" class="w-9 h-9 flex items-center justify-center text-gray-700 dark:text-gray-300 hover:text-[#c9a96e] dark:hover:text-[#c9a96e] transition-colors rounded-full" title="Toggle Dark Mode">
+          <button onclick="toggleDarkMode()" class="w-9 h-9 flex items-center justify-center text-[#1a1a1a] dark:text-white hover:text-[#a0722a] dark:hover:text-[#a0722a] transition-colors rounded-full font-medium" title="Toggle Dark Mode">
             <svg id="sunIcon" class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
             <svg id="moonIcon" class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
           </button>
 
           <!-- RTL Toggle -->
-          <button onclick="toggleRTL()" class="h-9 px-3 flex items-center justify-center text-xs font-semibold uppercase tracking-wider text-gray-700 dark:text-gray-300 hover:text-[#c9a96e] dark:hover:text-[#c9a96e] border border-gray-200 dark:border-gray-700 hover:border-[#c9a96e] dark:hover:border-[#c9a96e] rounded-full transition-all" title="Toggle text direction">
+          <button onclick="toggleRTL()" class="h-9 px-3 flex items-center justify-center text-xs font-bold uppercase tracking-wider text-[#1a1a1a] dark:text-white hover:text-[#a0722a] dark:hover:text-[#a0722a] border border-gray-200 dark:border-gray-700 hover:border-[#a0722a] dark:hover:border-[#a0722a] rounded-full transition-all" title="Toggle text direction">
             <span id="rtlToggleLabel">RTL</span>
           </button>
+
+          <!-- Auth Links -->
+          <div class="flex items-center gap-3 ml-2 pl-4 border-l border-gray-200 dark:border-gray-700">
+            <a href="login.html" class="px-4 py-2 border border-black dark:border-white text-[#1a1a1a] dark:text-white text-xs font-bold uppercase tracking-wider rounded-full hover:border-[#a0722a] dark:hover:border-[#a0722a] hover:text-[#a0722a] dark:hover:text-[#a0722a] transition-all">Login</a>
+            <a href="signup.html" class="px-4 py-2 bg-[#1a1a1a] dark:bg-white text-white dark:text-[#1a1a1a] text-xs font-bold uppercase tracking-wider rounded-full hover:bg-[#a0722a] dark:hover:bg-[#a0722a] hover:text-white dark:hover:text-white transition-colors">Register</a>
+          </div>
         </div>
 
         <!-- Mobile/Tablet Hamburger (right) -->
-        <button onclick="openMobileMenu()" class="lg:hidden text-gray-700 dark:text-white flex-shrink-0 w-10 h-10 flex items-center justify-center rounded-full hover:bg-gray-100 dark:hover:bg-white/10 transition-colors" aria-label="Open menu">
+        <button onclick="openMobileMenu()" class="lg:hidden text-[#1a1a1a] dark:text-white flex-shrink-0 w-10 h-10 flex items-center justify-center rounded-full hover:bg-gray-100 dark:hover:bg-white/10 transition-colors font-medium" aria-label="Open menu">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
         </button>
 
@@ -253,9 +259,9 @@ function renderNavbar(activePage) {
         color: #1f2937; text-decoration: none;
         border-radius: 10px; transition: all 0.2s;
       }
-      .mobile-nav-link:hover { background: rgba(201,169,110,0.08); color: #c9a96e; }
+      .mobile-nav-link:hover { background: rgba(160,114,42,0.08); color: #a0722a; }
       .dark .mobile-nav-link { color: #e5e7eb; }
-      .dark .mobile-nav-link:hover { background: rgba(201,169,110,0.1); color: #c9a96e; }
+      .dark .mobile-nav-link:hover { background: rgba(160,114,42,0.1); color: #a0722a; }
 
       .mobile-submenu { padding: 0 0.5rem 0.25rem; }
       .mobile-sub-link {
@@ -263,9 +269,9 @@ function renderNavbar(activePage) {
         font-size: 0.8125rem; color: #6b7280; text-decoration: none;
         border-radius: 8px; transition: all 0.2s;
       }
-      .mobile-sub-link:hover { color: #c9a96e; background: rgba(201,169,110,0.06); }
+      .mobile-sub-link:hover { color: #a0722a; background: rgba(160,114,42,0.06); }
       .dark .mobile-sub-link { color: #9ca3af; }
-      .dark .mobile-sub-link:hover { color: #c9a96e; background: rgba(201,169,110,0.08); }
+      .dark .mobile-sub-link:hover { color: #a0722a; background: rgba(160,114,42,0.08); }
 
       .mobile-dropdown-trigger svg { transition: transform 0.3s ease; }
       .mobile-dropdown-trigger svg.rotate-180 { transform: rotate(180deg); }
@@ -325,7 +331,7 @@ function renderNavbar(activePage) {
         color: #374151; transition: all 0.2s;
       }
       .dark .mobile-rtl-badge { border-color: #4b5563; color: #d1d5db; }
-      .mobile-rtl-badge:hover { border-color: #c9a96e; color: #c9a96e; }
+      .mobile-rtl-badge:hover { border-color: #a0722a; color: #a0722a; }
 
       /* Auth Links (Login / Sign Up as menu items) */
       .mobile-auth-links { padding: 0.25rem 0.75rem; }
@@ -350,7 +356,7 @@ function renderNavbar(activePage) {
         width: 36px; height: 36px; display: flex; align-items: center; justify-content: center;
         border-radius: 50%; color: #9ca3af; transition: all 0.2s;
       }
-      .mobile-social-link:hover { color: #c9a96e; background: rgba(201,169,110,0.08); }
+      .mobile-social-link:hover { color: #a0722a; background: rgba(160,114,42,0.08); }
 
       .mobile-footer-text {
         font-size: 0.625rem; color: #9ca3af;

@@ -1,4 +1,4 @@
-// Dark Mode
+﻿// Dark Mode
 function toggleDarkMode() {
   document.documentElement.classList.toggle('dark');
   const isDark = document.documentElement.classList.contains('dark');

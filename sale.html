@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
@@ -16,7 +16,7 @@
             cormorant: ['Cormorant Garamond', 'serif']
           },
           colors: {
-            gold: '#c9a96e'
+            gold: '#a0722a'
           }
         }
       }
@@ -40,7 +40,7 @@
   <div id="navbar-container"></div>
 
 <!-- Merged Flash Sale & Countdown Section -->
-<section class="relative min-h-[75vh] sm:min-h-[80vh] lg:min-h-[85vh] flex flex-col items-center justify-center overflow-hidden bg-[#1a1a1a] px-4 py-12 sm:py-16">
+<section class="relative h-screen flex flex-col items-center justify-center overflow-hidden bg-[#1a1a1a] px-4 py-12 sm:py-16 text-center">
   
   <!-- Background Image with Subtle Opacity -->
   <div class="absolute inset-0 opacity-1 pointer-events-none">
@@ -48,7 +48,7 @@
   </div>
   
   <!-- Premium Gradients -->
-  <div class="absolute inset-0 bg-gradient-to-br from-[#1a1a1a] via-[#1a1a1a]/95 to-[#c9a96e]/30 pointer-events-none"></div>
+  <div class="absolute inset-0 bg-gradient-to-br from-[#1a1a1a] via-[#1a1a1a]/95 to-[#a0722a]/30 pointer-events-none"></div>
   <div class="absolute inset-0 bg-gradient-to-t from-[#1a1a1a]/90 via-[#1a1a1a]/50 to-[#1a1a1a]/60 pointer-events-none"></div>
 
   <!-- Main Content Wrapper -->
@@ -56,14 +56,24 @@
     
   
     
+    <nav class="inline-block mb-6 fade-up" aria-label="Breadcrumb">
+      <ol class="flex items-center justify-center gap-2 bg-white text-[#1a1a1a] text-xs font-bold tracking-[0.2em] uppercase rounded-full px-6 py-2.5 shadow-md">
+        <li><a href="index.html" class="hover:text-[#a0722a] transition-colors">Home</a></li>
+        <li>
+          <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        </li>
+        <li class="text-[#a0722a]">Sale</li>
+      </ol>
+    </nav>
+    
     <!-- Hero Header (Optimized Size) -->
-    <h1 class="font-playfair text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-white leading-none tracking-tight fade-up" style="transition-delay:0.1s">
+    <h1 class="font-playfair text-5xl sm:text-6xl lg:text-7xl xl:text-8xl leading-none tracking-tight fade-up" style="color:#ffffff; font-weight:800; transition-delay:0.1s; text-shadow:0 2px 20px rgba(0,0,0,0.7);">
       SALE
     </h1>
     
     <!-- Subtitles -->
     <p class="font-cormorant text-xl sm:text-2xl md:text-3xl text-white/80 mt-3 sm:mt-4 mb-1 fade-up" style="transition-delay:0.2s">
-      Up to <span class="text-[#c9a96e] font-semibold">70% OFF</span> Everything
+      Up to <span class="text-[#a0722a] font-semibold">70% OFF</span> Everything
     </p>
     
     <p class="text-white/40 text-xs sm:text-sm mt-2 mb-6 sm:mb-8 fade-up" style="transition-delay:0.3s">
@@ -76,7 +86,7 @@
       
       <div class="flex justify-center gap-2.5 sm:gap-3.5">
         <!-- Days -->
-        <div class="bg-[#c9a96e] rounded-xl w-16 h-16 sm:w-20 sm:h-20 flex flex-col items-center justify-center pulse-glow shadow-lg shadow-[#c9a96e]/15">
+        <div class="bg-[#a0722a] rounded-xl w-16 h-16 sm:w-20 sm:h-20 flex flex-col items-center justify-center pulse-glow shadow-lg shadow-[#a0722a]/15">
           <span id="countdown-days" class="font-playfair text-xl sm:text-2xl font-bold text-white leading-none">00</span>
           <span class="text-white/80 text-[0.55rem] sm:text-[0.65rem] mt-1 tracking-wider uppercase">Days</span>
         </div>
@@ -100,7 +110,7 @@
     
     <!-- Action Buttons (Responsive Grid/Flex) -->
     <div class="flex flex-col sm:flex-row items-center justify-center gap-3 w-full sm:w-auto fade-up" style="transition-delay:0.4s">
-      <a href="#sale-products" class="group w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 sm:px-9 py-3 bg-[#c9a96e] text-white text-[0.7rem] sm:text-xs font-semibold uppercase tracking-[0.15em] rounded-full hover:bg-[#b8923a] transition-all duration-300 shadow-md shadow-[#c9a96e]/10">
+      <a href="#sale-products" class="group w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 sm:px-9 py-3 bg-[#a0722a] text-white text-[0.7rem] sm:text-xs font-semibold uppercase tracking-[0.15em] rounded-full hover:bg-[#8a5e1a] transition-all duration-300 shadow-md shadow-[#a0722a]/10">
         <span>Shop Sale</span>
         <svg class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
@@ -114,16 +124,16 @@
   </div>
 
   <!-- Bottom Premium Border Accent -->
-  <div class="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c9a96e]/50 to-transparent"></div>
+  <div class="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#a0722a]/50 to-transparent"></div>
 </section>
 
   <!-- Sale Products Grid -->
   <section id="sale-products" class="py-16 sm:py-20 md:py-24 lg:py-28">
     <div class="max-w-[1400px] mx-auto px-4 sm:px-6">
       <div class="text-center mb-12 sm:mb-16 fade-up">
-        <span class="inline-block bg-[#c9a96e]/10 dark:bg-[#c9a96e]/20 text-[#c9a96e] font-semibold text-[0.65rem] sm:text-xs tracking-[0.2em] uppercase px-4 sm:px-5 py-1.5 sm:py-2 rounded-full mb-4 sm:mb-5">Hot Deals</span>
+        <span class="inline-block bg-[#a0722a]/10 dark:bg-[#a0722a]/20 text-[#a0722a] font-semibold text-[0.65rem] sm:text-xs tracking-[0.2em] uppercase px-4 sm:px-5 py-1.5 sm:py-2 rounded-full mb-4 sm:mb-5">Hot Deals</span>
         <h2 class="font-playfair text-3xl sm:text-4xl md:text-5xl font-bold text-[#1a1a1a] dark:text-white leading-tight mb-3 sm:mb-4">Sale Products</h2>
-        <p class="text-gray-700 dark:text-gray-400 text-sm sm:text-base font-light tracking-wide max-w-xl mx-auto">Premium pieces at extraordinary prices. While they last.</p>
+        <p class="text-[#1a1a1a] dark:text-white text-sm sm:text-base font-normal tracking-wide max-w-xl mx-auto">Premium pieces at extraordinary prices. While they last.</p>
       </div>
 
       <!-- Product Grid -->
@@ -134,21 +144,21 @@
           <div class="relative overflow-hidden rounded-xl sm:rounded-2xl mb-3 sm:mb-4 bg-gray-100 dark:bg-gray-800/50 aspect-[3/4]">
             <img src="images/sale1.avif" alt="Wool Blend Overcoat" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
             <span class="absolute top-3 left-3 bg-[#dc2626] text-white text-[0.6rem] sm:text-xs font-bold px-2.5 sm:px-3 py-1 rounded-md sm:rounded-full">SALE</span>
-            <span class="absolute top-3 right-3 bg-[#1a1a1a] dark:bg-white dark:text-[#1a1a1a] text-white text-[0.6rem] sm:text-xs font-bold px-2 sm:px-2.5 py-1 rounded-md sm:rounded-full">-50%</span>
+            <span class="absolute top-3 right-3 bg-[#1a1a1a] dark:bg-white dark:text-white text-white text-[0.6rem] sm:text-xs font-bold px-2 sm:px-2.5 py-1 rounded-md sm:rounded-full">-50%</span>
             <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-500"></div>
             <div class="absolute top-3 right-3 mt-10 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-x-4 group-hover:translate-x-0">
-              <button class="bg-white dark:bg-[#1a1a1a] rounded-full p-2 sm:p-2.5 shadow-lg hover:bg-[#c9a96e] hover:text-white transition text-gray-800 dark:text-gray-300" title="Add to Wishlist">
+              <button class="bg-white dark:bg-[#1a1a1a] rounded-full p-2 sm:p-2.5 shadow-lg hover:bg-[#a0722a] hover:text-white transition text-[#1a1a1a] dark:text-white font-medium" title="Add to Wishlist">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
               </button>
             </div>
-            <button class="absolute bottom-0 left-0 right-0 bg-[#c9a96e] text-white py-2.5 sm:py-3 text-[0.65rem] sm:text-xs font-bold uppercase tracking-wider translate-y-full group-hover:translate-y-0 transition-transform duration-500 hover:bg-[#b8923a]">
+            <button class="absolute bottom-0 left-0 right-0 bg-[#a0722a] text-white py-2.5 sm:py-3 text-[0.65rem] sm:text-xs font-bold uppercase tracking-wider translate-y-full group-hover:translate-y-0 transition-transform duration-500 hover:bg-[#8a5e1a]">
               Add to Cart
             </button>
           </div>
-          <h3 class="font-playfair text-sm sm:text-base md:text-lg font-medium mb-1 dark:text-white truncate group-hover:text-[#c9a96e] transition-colors duration-300">Wool Blend Overcoat</h3>
+          <h3 class="font-playfair text-sm sm:text-base md:text-lg font-medium mb-1 dark:text-white truncate group-hover:text-[#a0722a] transition-colors duration-300">Wool Blend Overcoat</h3>
           <div class="flex items-center gap-2">
-            <span class="text-gray-800 dark:text-gray-500 line-through text-xs sm:text-sm">$320.00</span>
-            <span class="text-[#c9a96e] font-bold text-sm sm:text-base">$160.00</span>
+            <span class="text-[#1a1a1a] dark:text-white line-through text-xs sm:text-sm font-medium">$320.00</span>
+            <span class="text-[#a0722a] font-bold text-sm sm:text-base">$160.00</span>
           </div>
         </div>
 
@@ -157,21 +167,21 @@
           <div class="relative overflow-hidden rounded-xl sm:rounded-2xl mb-3 sm:mb-4 bg-gray-100 dark:bg-gray-800/50 aspect-[3/4]">
             <img src="images/sale2.avif" alt="Silk Blouse" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
             <span class="absolute top-3 left-3 bg-[#dc2626] text-white text-[0.6rem] sm:text-xs font-bold px-2.5 sm:px-3 py-1 rounded-md sm:rounded-full">SALE</span>
-            <span class="absolute top-3 right-3 bg-[#1a1a1a] dark:bg-white dark:text-[#1a1a1a] text-white text-[0.6rem] sm:text-xs font-bold px-2 sm:px-2.5 py-1 rounded-md sm:rounded-full">-40%</span>
+            <span class="absolute top-3 right-3 bg-[#1a1a1a] dark:bg-white dark:text-white text-white text-[0.6rem] sm:text-xs font-bold px-2 sm:px-2.5 py-1 rounded-md sm:rounded-full">-40%</span>
             <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-500"></div>
             <div class="absolute top-3 right-3 mt-10 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-x-4 group-hover:translate-x-0">
-              <button class="bg-white dark:bg-[#1a1a1a] rounded-full p-2 sm:p-2.5 shadow-lg hover:bg-[#c9a96e] hover:text-white transition text-gray-800 dark:text-gray-300" title="Add to Wishlist">
+              <button class="bg-white dark:bg-[#1a1a1a] rounded-full p-2 sm:p-2.5 shadow-lg hover:bg-[#a0722a] hover:text-white transition text-[#1a1a1a] dark:text-white font-medium" title="Add to Wishlist">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
               </button>
             </div>
-            <button class="absolute bottom-0 left-0 right-0 bg-[#c9a96e] text-white py-2.5 sm:py-3 text-[0.65rem] sm:text-xs font-bold uppercase tracking-wider translate-y-full group-hover:translate-y-0 transition-transform duration-500 hover:bg-[#b8923a]">
+            <button class="absolute bottom-0 left-0 right-0 bg-[#a0722a] text-white py-2.5 sm:py-3 text-[0.65rem] sm:text-xs font-bold uppercase tracking-wider translate-y-full group-hover:translate-y-0 transition-transform duration-500 hover:bg-[#8a5e1a]">
               Add to Cart
             </button>
           </div>
-          <h3 class="font-playfair text-sm sm:text-base md:text-lg font-medium mb-1 dark:text-white truncate group-hover:text-[#c9a96e] transition-colors duration-300">Silk Blouse</h3>
+          <h3 class="font-playfair text-sm sm:text-base md:text-lg font-medium mb-1 dark:text-white truncate group-hover:text-[#a0722a] transition-colors duration-300">Silk Blouse</h3>
           <div class="flex items-center gap-2">
-            <span class="text-gray-800 dark:text-gray-500 line-through text-xs sm:text-sm">$145.00</span>
-            <span class="text-[#c9a96e] font-bold text-sm sm:text-base">$87.00</span>
+            <span class="text-[#1a1a1a] dark:text-white line-through text-xs sm:text-sm font-medium">$145.00</span>
+            <span class="text-[#a0722a] font-bold text-sm sm:text-base">$87.00</span>
           </div>
         </div>
 
@@ -180,21 +190,21 @@
           <div class="relative overflow-hidden rounded-xl sm:rounded-2xl mb-3 sm:mb-4 bg-gray-100 dark:bg-gray-800/50 aspect-[3/4]">
             <img src="images/sale3.avif" alt="Slim Fit Denim" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
             <span class="absolute top-3 left-3 bg-[#dc2626] text-white text-[0.6rem] sm:text-xs font-bold px-2.5 sm:px-3 py-1 rounded-md sm:rounded-full">SALE</span>
-            <span class="absolute top-3 right-3 bg-[#1a1a1a] dark:bg-white dark:text-[#1a1a1a] text-white text-[0.6rem] sm:text-xs font-bold px-2 sm:px-2.5 py-1 rounded-md sm:rounded-full">-60%</span>
+            <span class="absolute top-3 right-3 bg-[#1a1a1a] dark:bg-white dark:text-white text-white text-[0.6rem] sm:text-xs font-bold px-2 sm:px-2.5 py-1 rounded-md sm:rounded-full">-60%</span>
             <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-500"></div>
             <div class="absolute top-3 right-3 mt-10 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-x-4 group-hover:translate-x-0">
-              <button class="bg-white dark:bg-[#1a1a1a] rounded-full p-2 sm:p-2.5 shadow-lg hover:bg-[#c9a96e] hover:text-white transition text-gray-800 dark:text-gray-300" title="Add to Wishlist">
+              <button class="bg-white dark:bg-[#1a1a1a] rounded-full p-2 sm:p-2.5 shadow-lg hover:bg-[#a0722a] hover:text-white transition text-[#1a1a1a] dark:text-white font-medium" title="Add to Wishlist">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
               </button>
             </div>
-            <button class="absolute bottom-0 left-0 right-0 bg-[#c9a96e] text-white py-2.5 sm:py-3 text-[0.65rem] sm:text-xs font-bold uppercase tracking-wider translate-y-full group-hover:translate-y-0 transition-transform duration-500 hover:bg-[#b8923a]">
+            <button class="absolute bottom-0 left-0 right-0 bg-[#a0722a] text-white py-2.5 sm:py-3 text-[0.65rem] sm:text-xs font-bold uppercase tracking-wider translate-y-full group-hover:translate-y-0 transition-transform duration-500 hover:bg-[#8a5e1a]">
               Add to Cart
             </button>
           </div>
-          <h3 class="font-playfair text-sm sm:text-base md:text-lg font-medium mb-1 dark:text-white truncate group-hover:text-[#c9a96e] transition-colors duration-300">Slim Fit Denim</h3>
+          <h3 class="font-playfair text-sm sm:text-base md:text-lg font-medium mb-1 dark:text-white truncate group-hover:text-[#a0722a] transition-colors duration-300">Slim Fit Denim</h3>
           <div class="flex items-center gap-2">
-            <span class="text-gray-800 dark:text-gray-500 line-through text-xs sm:text-sm">$120.00</span>
-            <span class="text-[#c9a96e] font-bold text-sm sm:text-base">$48.00</span>
+            <span class="text-[#1a1a1a] dark:text-white line-through text-xs sm:text-sm font-medium">$120.00</span>
+            <span class="text-[#a0722a] font-bold text-sm sm:text-base">$48.00</span>
           </div>
         </div>
 
@@ -203,21 +213,21 @@
           <div class="relative overflow-hidden rounded-xl sm:rounded-2xl mb-3 sm:mb-4 bg-gray-100 dark:bg-gray-800/50 aspect-[3/4]">
             <img src="images/sale4.avif" alt="Floral Wrap Dress" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
             <span class="absolute top-3 left-3 bg-[#dc2626] text-white text-[0.6rem] sm:text-xs font-bold px-2.5 sm:px-3 py-1 rounded-md sm:rounded-full">SALE</span>
-            <span class="absolute top-3 right-3 bg-[#1a1a1a] dark:bg-white dark:text-[#1a1a1a] text-white text-[0.6rem] sm:text-xs font-bold px-2 sm:px-2.5 py-1 rounded-md sm:rounded-full">-35%</span>
+            <span class="absolute top-3 right-3 bg-[#1a1a1a] dark:bg-white dark:text-white text-white text-[0.6rem] sm:text-xs font-bold px-2 sm:px-2.5 py-1 rounded-md sm:rounded-full">-35%</span>
             <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-500"></div>
             <div class="absolute top-3 right-3 mt-10 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-x-4 group-hover:translate-x-0">
-              <button class="bg-white dark:bg-[#1a1a1a] rounded-full p-2 sm:p-2.5 shadow-lg hover:bg-[#c9a96e] hover:text-white transition text-gray-800 dark:text-gray-300" title="Add to Wishlist">
+              <button class="bg-white dark:bg-[#1a1a1a] rounded-full p-2 sm:p-2.5 shadow-lg hover:bg-[#a0722a] hover:text-white transition text-[#1a1a1a] dark:text-white font-medium" title="Add to Wishlist">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
               </button>
             </div>
-            <button class="absolute bottom-0 left-0 right-0 bg-[#c9a96e] text-white py-2.5 sm:py-3 text-[0.65rem] sm:text-xs font-bold uppercase tracking-wider translate-y-full group-hover:translate-y-0 transition-transform duration-500 hover:bg-[#b8923a]">
+            <button class="absolute bottom-0 left-0 right-0 bg-[#a0722a] text-white py-2.5 sm:py-3 text-[0.65rem] sm:text-xs font-bold uppercase tracking-wider translate-y-full group-hover:translate-y-0 transition-transform duration-500 hover:bg-[#8a5e1a]">
               Add to Cart
             </button>
           </div>
-          <h3 class="font-playfair text-sm sm:text-base md:text-lg font-medium mb-1 dark:text-white truncate group-hover:text-[#c9a96e] transition-colors duration-300">Floral Wrap Dress</h3>
+          <h3 class="font-playfair text-sm sm:text-base md:text-lg font-medium mb-1 dark:text-white truncate group-hover:text-[#a0722a] transition-colors duration-300">Floral Wrap Dress</h3>
           <div class="flex items-center gap-2">
-            <span class="text-gray-800 dark:text-gray-500 line-through text-xs sm:text-sm">$185.00</span>
-            <span class="text-[#c9a96e] font-bold text-sm sm:text-base">$120.25</span>
+            <span class="text-[#1a1a1a] dark:text-white line-through text-xs sm:text-sm font-medium">$185.00</span>
+            <span class="text-[#a0722a] font-bold text-sm sm:text-base">$120.25</span>
           </div>
         </div>
 
@@ -226,21 +236,21 @@
           <div class="relative overflow-hidden rounded-xl sm:rounded-2xl mb-3 sm:mb-4 bg-gray-100 dark:bg-gray-800/50 aspect-[3/4]">
             <img src="images/sale5.avif" alt="Leather Biker Jacket" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
             <span class="absolute top-3 left-3 bg-[#dc2626] text-white text-[0.6rem] sm:text-xs font-bold px-2.5 sm:px-3 py-1 rounded-md sm:rounded-full">SALE</span>
-            <span class="absolute top-3 right-3 bg-[#1a1a1a] dark:bg-white dark:text-[#1a1a1a] text-white text-[0.6rem] sm:text-xs font-bold px-2 sm:px-2.5 py-1 rounded-md sm:rounded-full">-45%</span>
+            <span class="absolute top-3 right-3 bg-[#1a1a1a] dark:bg-white dark:text-white text-white text-[0.6rem] sm:text-xs font-bold px-2 sm:px-2.5 py-1 rounded-md sm:rounded-full">-45%</span>
             <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-500"></div>
             <div class="absolute top-3 right-3 mt-10 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-x-4 group-hover:translate-x-0">
-              <button class="bg-white dark:bg-[#1a1a1a] rounded-full p-2 sm:p-2.5 shadow-lg hover:bg-[#c9a96e] hover:text-white transition text-gray-800 dark:text-gray-300" title="Add to Wishlist">
+              <button class="bg-white dark:bg-[#1a1a1a] rounded-full p-2 sm:p-2.5 shadow-lg hover:bg-[#a0722a] hover:text-white transition text-[#1a1a1a] dark:text-white font-medium" title="Add to Wishlist">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
               </button>
             </div>
-            <button class="absolute bottom-0 left-0 right-0 bg-[#c9a96e] text-white py-2.5 sm:py-3 text-[0.65rem] sm:text-xs font-bold uppercase tracking-wider translate-y-full group-hover:translate-y-0 transition-transform duration-500 hover:bg-[#b8923a]">
+            <button class="absolute bottom-0 left-0 right-0 bg-[#a0722a] text-white py-2.5 sm:py-3 text-[0.65rem] sm:text-xs font-bold uppercase tracking-wider translate-y-full group-hover:translate-y-0 transition-transform duration-500 hover:bg-[#8a5e1a]">
               Add to Cart
             </button>
           </div>
-          <h3 class="font-playfair text-sm sm:text-base md:text-lg font-medium mb-1 dark:text-white truncate group-hover:text-[#c9a96e] transition-colors duration-300">Leather Biker Jacket</h3>
+          <h3 class="font-playfair text-sm sm:text-base md:text-lg font-medium mb-1 dark:text-white truncate group-hover:text-[#a0722a] transition-colors duration-300">Leather Biker Jacket</h3>
           <div class="flex items-center gap-2">
-            <span class="text-gray-800 dark:text-gray-500 line-through text-xs sm:text-sm">$450.00</span>
-            <span class="text-[#c9a96e] font-bold text-sm sm:text-base">$247.50</span>
+            <span class="text-[#1a1a1a] dark:text-white line-through text-xs sm:text-sm font-medium">$450.00</span>
+            <span class="text-[#a0722a] font-bold text-sm sm:text-base">$247.50</span>
           </div>
         </div>
 
@@ -249,21 +259,21 @@
           <div class="relative overflow-hidden rounded-xl sm:rounded-2xl mb-3 sm:mb-4 bg-gray-100 dark:bg-gray-800/50 aspect-[3/4]">
             <img src="images/sale6.avif" alt="Cotton Trench Coat" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
             <span class="absolute top-3 left-3 bg-[#dc2626] text-white text-[0.6rem] sm:text-xs font-bold px-2.5 sm:px-3 py-1 rounded-md sm:rounded-full">SALE</span>
-            <span class="absolute top-3 right-3 bg-[#1a1a1a] dark:bg-white dark:text-[#1a1a1a] text-white text-[0.6rem] sm:text-xs font-bold px-2 sm:px-2.5 py-1 rounded-md sm:rounded-full">-70%</span>
+            <span class="absolute top-3 right-3 bg-[#1a1a1a] dark:bg-white dark:text-white text-white text-[0.6rem] sm:text-xs font-bold px-2 sm:px-2.5 py-1 rounded-md sm:rounded-full">-70%</span>
             <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-500"></div>
             <div class="absolute top-3 right-3 mt-10 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-x-4 group-hover:translate-x-0">
-              <button class="bg-white dark:bg-[#1a1a1a] rounded-full p-2 sm:p-2.5 shadow-lg hover:bg-[#c9a96e] hover:text-white transition text-gray-800 dark:text-gray-300" title="Add to Wishlist">
+              <button class="bg-white dark:bg-[#1a1a1a] rounded-full p-2 sm:p-2.5 shadow-lg hover:bg-[#a0722a] hover:text-white transition text-[#1a1a1a] dark:text-white font-medium" title="Add to Wishlist">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
               </button>
             </div>
-            <button class="absolute bottom-0 left-0 right-0 bg-[#c9a96e] text-white py-2.5 sm:py-3 text-[0.65rem] sm:text-xs font-bold uppercase tracking-wider translate-y-full group-hover:translate-y-0 transition-transform duration-500 hover:bg-[#b8923a]">
+            <button class="absolute bottom-0 left-0 right-0 bg-[#a0722a] text-white py-2.5 sm:py-3 text-[0.65rem] sm:text-xs font-bold uppercase tracking-wider translate-y-full group-hover:translate-y-0 transition-transform duration-500 hover:bg-[#8a5e1a]">
               Add to Cart
             </button>
           </div>
-          <h3 class="font-playfair text-sm sm:text-base md:text-lg font-medium mb-1 dark:text-white truncate group-hover:text-[#c9a96e] transition-colors duration-300">Cotton Trench Coat</h3>
+          <h3 class="font-playfair text-sm sm:text-base md:text-lg font-medium mb-1 dark:text-white truncate group-hover:text-[#a0722a] transition-colors duration-300">Cotton Trench Coat</h3>
           <div class="flex items-center gap-2">
-            <span class="text-gray-800 dark:text-gray-500 line-through text-xs sm:text-sm">$280.00</span>
-            <span class="text-[#c9a96e] font-bold text-sm sm:text-base">$84.00</span>
+            <span class="text-[#1a1a1a] dark:text-white line-through text-xs sm:text-sm font-medium">$280.00</span>
+            <span class="text-[#a0722a] font-bold text-sm sm:text-base">$84.00</span>
           </div>
         </div>
 
@@ -272,21 +282,21 @@
           <div class="relative overflow-hidden rounded-xl sm:rounded-2xl mb-3 sm:mb-4 bg-gray-100 dark:bg-gray-800/50 aspect-[3/4]">
             <img src="images/sale7.avif" alt="Suede Chelsea Boots" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
             <span class="absolute top-3 left-3 bg-[#dc2626] text-white text-[0.6rem] sm:text-xs font-bold px-2.5 sm:px-3 py-1 rounded-md sm:rounded-full">SALE</span>
-            <span class="absolute top-3 right-3 bg-[#1a1a1a] dark:bg-white dark:text-[#1a1a1a] text-white text-[0.6rem] sm:text-xs font-bold px-2 sm:px-2.5 py-1 rounded-md sm:rounded-full">-30%</span>
+            <span class="absolute top-3 right-3 bg-[#1a1a1a] dark:bg-white dark:text-white text-white text-[0.6rem] sm:text-xs font-bold px-2 sm:px-2.5 py-1 rounded-md sm:rounded-full">-30%</span>
             <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-500"></div>
             <div class="absolute top-3 right-3 mt-10 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-x-4 group-hover:translate-x-0">
-              <button class="bg-white dark:bg-[#1a1a1a] rounded-full p-2 sm:p-2.5 shadow-lg hover:bg-[#c9a96e] hover:text-white transition text-gray-800 dark:text-gray-300" title="Add to Wishlist">
+              <button class="bg-white dark:bg-[#1a1a1a] rounded-full p-2 sm:p-2.5 shadow-lg hover:bg-[#a0722a] hover:text-white transition text-[#1a1a1a] dark:text-white font-medium" title="Add to Wishlist">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
               </button>
             </div>
-            <button class="absolute bottom-0 left-0 right-0 bg-[#c9a96e] text-white py-2.5 sm:py-3 text-[0.65rem] sm:text-xs font-bold uppercase tracking-wider translate-y-full group-hover:translate-y-0 transition-transform duration-500 hover:bg-[#b8923a]">
+            <button class="absolute bottom-0 left-0 right-0 bg-[#a0722a] text-white py-2.5 sm:py-3 text-[0.65rem] sm:text-xs font-bold uppercase tracking-wider translate-y-full group-hover:translate-y-0 transition-transform duration-500 hover:bg-[#8a5e1a]">
               Add to Cart
             </button>
           </div>
-          <h3 class="font-playfair text-sm sm:text-base md:text-lg font-medium mb-1 dark:text-white truncate group-hover:text-[#c9a96e] transition-colors duration-300">Suede Chelsea Boots</h3>
+          <h3 class="font-playfair text-sm sm:text-base md:text-lg font-medium mb-1 dark:text-white truncate group-hover:text-[#a0722a] transition-colors duration-300">Suede Chelsea Boots</h3>
           <div class="flex items-center gap-2">
-            <span class="text-gray-800 dark:text-gray-500 line-through text-xs sm:text-sm">$240.00</span>
-            <span class="text-[#c9a96e] font-bold text-sm sm:text-base">$168.00</span>
+            <span class="text-[#1a1a1a] dark:text-white line-through text-xs sm:text-sm font-medium">$240.00</span>
+            <span class="text-[#a0722a] font-bold text-sm sm:text-base">$168.00</span>
           </div>
         </div>
 
@@ -295,21 +305,21 @@
           <div class="relative overflow-hidden rounded-xl sm:rounded-2xl mb-3 sm:mb-4 bg-gray-100 dark:bg-gray-800/50 aspect-[3/4]">
             <img src="images/sale8.avif" alt="Structured Tote Bag" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
             <span class="absolute top-3 left-3 bg-[#dc2626] text-white text-[0.6rem] sm:text-xs font-bold px-2.5 sm:px-3 py-1 rounded-md sm:rounded-full">SALE</span>
-            <span class="absolute top-3 right-3 bg-[#1a1a1a] dark:bg-white dark:text-[#1a1a1a] text-white text-[0.6rem] sm:text-xs font-bold px-2 sm:px-2.5 py-1 rounded-md sm:rounded-full">-55%</span>
+            <span class="absolute top-3 right-3 bg-[#1a1a1a] dark:bg-white dark:text-white text-white text-[0.6rem] sm:text-xs font-bold px-2 sm:px-2.5 py-1 rounded-md sm:rounded-full">-55%</span>
             <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-500"></div>
             <div class="absolute top-3 right-3 mt-10 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-x-4 group-hover:translate-x-0">
-              <button class="bg-white dark:bg-[#1a1a1a] rounded-full p-2 sm:p-2.5 shadow-lg hover:bg-[#c9a96e] hover:text-white transition text-gray-800 dark:text-gray-300" title="Add to Wishlist">
+              <button class="bg-white dark:bg-[#1a1a1a] rounded-full p-2 sm:p-2.5 shadow-lg hover:bg-[#a0722a] hover:text-white transition text-[#1a1a1a] dark:text-white font-medium" title="Add to Wishlist">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
               </button>
             </div>
-            <button class="absolute bottom-0 left-0 right-0 bg-[#c9a96e] text-white py-2.5 sm:py-3 text-[0.65rem] sm:text-xs font-bold uppercase tracking-wider translate-y-full group-hover:translate-y-0 transition-transform duration-500 hover:bg-[#b8923a]">
+            <button class="absolute bottom-0 left-0 right-0 bg-[#a0722a] text-white py-2.5 sm:py-3 text-[0.65rem] sm:text-xs font-bold uppercase tracking-wider translate-y-full group-hover:translate-y-0 transition-transform duration-500 hover:bg-[#8a5e1a]">
               Add to Cart
             </button>
           </div>
-          <h3 class="font-playfair text-sm sm:text-base md:text-lg font-medium mb-1 dark:text-white truncate group-hover:text-[#c9a96e] transition-colors duration-300">Structured Tote Bag</h3>
+          <h3 class="font-playfair text-sm sm:text-base md:text-lg font-medium mb-1 dark:text-white truncate group-hover:text-[#a0722a] transition-colors duration-300">Structured Tote Bag</h3>
           <div class="flex items-center gap-2">
-            <span class="text-gray-800 dark:text-gray-500 line-through text-xs sm:text-sm">$195.00</span>
-            <span class="text-[#c9a96e] font-bold text-sm sm:text-base">$87.75</span>
+            <span class="text-[#1a1a1a] dark:text-white line-through text-xs sm:text-sm font-medium">$195.00</span>
+            <span class="text-[#a0722a] font-bold text-sm sm:text-base">$87.75</span>
           </div>
         </div>
 
@@ -321,49 +331,49 @@
   <section class="py-16 sm:py-20 md:py-24 bg-gray-50/50 dark:bg-[#0a0a0a]/80">
     <div class="max-w-[1400px] mx-auto px-4 sm:px-6">
       <div class="text-center mb-12 sm:mb-14 md:mb-16 fade-up">
-        <span class="inline-block text-[#c9a96e] text-[0.65rem] sm:text-xs font-bold uppercase tracking-[0.3em] mb-3 sm:mb-4">Don't Miss Out</span>
+        <span class="inline-block text-[#a0722a] text-[0.65rem] sm:text-xs font-bold uppercase tracking-[0.3em] mb-3 sm:mb-4">Don't Miss Out</span>
         <h2 class="font-playfair text-3xl sm:text-4xl md:text-5xl font-bold text-[#1a1a1a] dark:text-white leading-tight mb-3 sm:mb-4">Special Offers</h2>
-        <p class="text-gray-700 dark:text-gray-400 text-sm sm:text-base font-light tracking-wide max-w-xl mx-auto">Extra savings on top of already reduced prices.</p>
+        <p class="text-[#1a1a1a] dark:text-white text-sm sm:text-base font-normal tracking-wide max-w-xl mx-auto">Extra savings on top of already reduced prices.</p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
 
         <!-- Offer 1 -->
-        <div class="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-[#1a1a1a] text-white p-7 sm:p-8 md:p-10 group fade-up transition-all duration-500 hover:shadow-2xl hover:shadow-[#c9a96e]/10" style="transition-delay:0.05s">
-          <div class="absolute top-0 right-0 w-32 h-32 bg-[#c9a96e]/15 rounded-full -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-700"></div>
-          <span class="text-[#c9a96e] text-[0.6rem] sm:text-xs font-bold tracking-[0.25em] uppercase mb-4 sm:mb-5 block">Bundle Deal</span>
+        <div class="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-[#1a1a1a] text-white p-7 sm:p-8 md:p-10 group fade-up transition-all duration-500 hover:shadow-2xl hover:shadow-[#a0722a]/10" style="transition-delay:0.05s">
+          <div class="absolute top-0 right-0 w-32 h-32 bg-[#a0722a]/15 rounded-full -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-700"></div>
+          <span class="text-[#a0722a] text-[0.6rem] sm:text-xs font-bold tracking-[0.25em] uppercase mb-4 sm:mb-5 block">Bundle Deal</span>
           <h3 class="font-playfair text-xl sm:text-2xl font-bold mb-3 sm:mb-4">Buy 2, Get 1 Free</h3>
           <p class="text-white/50 text-xs sm:text-sm leading-relaxed mb-6 sm:mb-8">
             Mix and match any items. The lowest-priced item is on us. Stack with sale prices for maximum savings.
           </p>
-          <a href="#" class="inline-flex items-center text-[#c9a96e] font-semibold text-xs sm:text-sm hover:text-white transition group-hover:underline">
+          <a href="#" class="inline-flex items-center text-[#a0722a] font-semibold text-xs sm:text-sm hover:text-white transition group-hover:underline">
             Shop the Deal
             <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
           </a>
         </div>
 
         <!-- Offer 2 -->
-        <div class="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-[#1a1a1a] text-white p-7 sm:p-8 md:p-10 group fade-up transition-all duration-500 hover:shadow-2xl hover:shadow-[#c9a96e]/10" style="transition-delay:0.1s">
-          <div class="absolute top-0 right-0 w-32 h-32 bg-[#c9a96e]/15 rounded-full -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-700"></div>
-          <span class="text-[#c9a96e] text-[0.6rem] sm:text-xs font-bold tracking-[0.25em] uppercase mb-4 sm:mb-5 block">Free Shipping</span>
+        <div class="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-[#1a1a1a] text-white p-7 sm:p-8 md:p-10 group fade-up transition-all duration-500 hover:shadow-2xl hover:shadow-[#a0722a]/10" style="transition-delay:0.1s">
+          <div class="absolute top-0 right-0 w-32 h-32 bg-[#a0722a]/15 rounded-full -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-700"></div>
+          <span class="text-[#a0722a] text-[0.6rem] sm:text-xs font-bold tracking-[0.25em] uppercase mb-4 sm:mb-5 block">Free Shipping</span>
           <h3 class="font-playfair text-xl sm:text-2xl font-bold mb-3 sm:mb-4">Orders Over $100</h3>
           <p class="text-white/50 text-xs sm:text-sm leading-relaxed mb-6 sm:mb-8">
             Free express shipping on all domestic orders over $100. 
           </p>
-          <a href="#" class="inline-flex items-center text-[#c9a96e] font-semibold text-xs sm:text-sm hover:text-white transition group-hover:underline">
+          <a href="#" class="inline-flex items-center text-[#a0722a] font-semibold text-xs sm:text-sm hover:text-white transition group-hover:underline">
             Start Shopping
             <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
           </a>
         </div>
 
         <!-- Offer 3 -->
-        <div class="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-[#1a1a1a] text-white p-7 sm:p-8 md:p-10 group fade-up transition-all duration-500 hover:shadow-2xl hover:shadow-[#c9a96e]/10" style="transition-delay:0.15s">
-          <div class="absolute top-0 right-0 w-32 h-32 bg-[#c9a96e]/15 rounded-full -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-700"></div>
-          <span class="text-[#c9a96e] text-[0.6rem] sm:text-xs font-bold tracking-[0.25em] uppercase mb-4 sm:mb-5 block">Students</span>
+        <div class="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-[#1a1a1a] text-white p-7 sm:p-8 md:p-10 group fade-up transition-all duration-500 hover:shadow-2xl hover:shadow-[#a0722a]/10" style="transition-delay:0.15s">
+          <div class="absolute top-0 right-0 w-32 h-32 bg-[#a0722a]/15 rounded-full -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-700"></div>
+          <span class="text-[#a0722a] text-[0.6rem] sm:text-xs font-bold tracking-[0.25em] uppercase mb-4 sm:mb-5 block">Students</span>
           <h3 class="font-playfair text-xl sm:text-2xl font-bold mb-3 sm:mb-4">15% Student Discount</h3>
           <p class="text-white/50 text-xs sm:text-sm leading-relaxed mb-6 sm:mb-8">
             Verify your student status and enjoy 15% off everything, all year long. Combines with sale pricing.
           </p>
-          <a href="#" class="inline-flex items-center text-[#c9a96e] font-semibold text-xs sm:text-sm hover:text-white transition group-hover:underline">
+          <a href="#" class="inline-flex items-center text-[#a0722a] font-semibold text-xs sm:text-sm hover:text-white transition group-hover:underline">
             Verify Now
             <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
           </a>
@@ -378,18 +388,18 @@
     <div class="max-w-[1400px] mx-auto px-4 sm:px-6">
       <div class="max-w-2xl mx-auto text-center fade-up">
         <h3 class="font-playfair text-2xl sm:text-3xl font-bold text-[#1a1a1a] dark:text-white mb-3">Have a Coupon Code?</h3>
-        <p class="text-gray-700 dark:text-gray-400 text-sm sm:text-base mb-8">Apply your code at checkout for extra savings on already reduced prices.</p>
+        <p class="text-[#1a1a1a] dark:text-white text-sm sm:text-base mb-8 font-medium">Apply your code at checkout for extra savings on already reduced prices.</p>
         <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" onsubmit="event.preventDefault()">
           <input
             type="text"
             placeholder="Enter coupon code"
             id="coupon-input"
-            class="flex-1 border-2 border-gray-200 dark:border-gray-700/80 rounded-full px-5 sm:px-6 py-3 sm:py-3.5 text-[#1a1a1a] dark:text-white dark:bg-[#1a1a1a] placeholder:text-gray-800 focus:outline-none focus:border-[#c9a96e] transition font-medium text-sm sm:text-base"
+            class="flex-1 border-2 border-gray-200 dark:border-gray-700/80 rounded-full px-5 sm:px-6 py-3 sm:py-3.5 text-[#1a1a1a] dark:text-white dark:bg-[#1a1a1a] placeholder:text-[#1a1a1a] focus:outline-none focus:border-[#a0722a] transition font-semibold text-sm sm:text-base"
           >
           <button
             type="submit"
             id="coupon-btn"
-            class="bg-[#c9a96e] hover:bg-[#b8923a] text-white font-semibold px-7 sm:px-8 py-3 sm:py-3.5 rounded-full transition-all duration-300 whitespace-nowrap text-sm sm:text-base"
+            class="bg-[#a0722a] hover:bg-[#8a5e1a] text-white font-semibold px-7 sm:px-8 py-3 sm:py-3.5 rounded-full transition-all duration-300 whitespace-nowrap text-sm sm:text-base"
           >
             Apply Code
           </button>
@@ -406,13 +416,13 @@
     </div>
     <div class="absolute inset-0 bg-gradient-to-r from-[#1a1a1a]/80 via-[#1a1a1a]/50 to-[#1a1a1a]/80"></div>
     <div class="relative z-10 max-w-[1400px] mx-auto px-4 sm:px-6 text-center fade-up">
-      <span class="inline-block bg-[#c9a96e] text-white text-[0.6rem] sm:text-xs font-bold tracking-[0.2em] uppercase px-5 sm:px-6 py-2 sm:py-2.5 rounded-full mb-5 sm:mb-6">Don't Miss Out</span>
+      <span class="inline-block bg-[#a0722a] text-white text-[0.6rem] sm:text-xs font-bold tracking-[0.2em] uppercase px-5 sm:px-6 py-2 sm:py-2.5 rounded-full mb-5 sm:mb-6">Don't Miss Out</span>
       <h2 class="font-playfair text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4 sm:mb-5" style="text-shadow: 0 2px 20px rgba(0,0,0,0.3);">The Sale Won't Last</h2>
       <p class="text-white/50 text-sm sm:text-base md:text-lg font-light tracking-wide max-w-xl mx-auto mb-8 sm:mb-10 leading-relaxed">
         Our biggest markdowns of the year &#8212; once stock runs out, it's gone for good. Shop now before your favorites sell out.
       </p>
       <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
-        <a href="#sale-products" class="group inline-flex items-center gap-2 px-8 sm:px-10 py-3.5 sm:py-4 bg-[#c9a96e] hover:bg-[#b8923a] text-white text-xs font-semibold uppercase tracking-[0.15em] rounded-full transition-all duration-300 shadow-lg shadow-[#c9a96e]/20 hover:shadow-[#c9a96e]/40">
+        <a href="#sale-products" class="group inline-flex items-center gap-2 px-8 sm:px-10 py-3.5 sm:py-4 bg-[#a0722a] hover:bg-[#8a5e1a] text-white text-xs font-semibold uppercase tracking-[0.15em] rounded-full transition-all duration-300 shadow-lg shadow-[#a0722a]/20 hover:shadow-[#a0722a]/40">
           Shop the Sale Now
           <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
         </a>
@@ -448,7 +458,7 @@
         msg.classList.remove('hidden');
       } else {
         msg.textContent = 'Please enter a valid coupon code.';
-        msg.className = 'mt-4 text-sm font-medium text-[#c9a96e]';
+        msg.className = 'mt-4 text-sm font-medium text-[#a0722a]';
         msg.classList.remove('hidden');
       }
     });

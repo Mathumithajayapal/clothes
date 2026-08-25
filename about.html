@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -17,7 +17,7 @@
             cormorant: ['Cormorant Garamond', 'serif'],
           },
           colors: {
-            gold: '#c9a96e',
+            gold: '#a0722a',
           }
         }
       }
@@ -30,21 +30,23 @@
 <body class="bg-white dark:bg-[#0f0f0f] font-['Inter',sans-serif]">
 
   <!-- Page Hero with Breadcrumb -->
-  <section class="relative h-[50vh] flex items-end overflow-hidden">
+  <section class="relative h-screen flex items-center justify-center text-center overflow-hidden">
     <div class="absolute inset-0">
       <img src="images/about1.jpg" alt="Fashion atelier workspace" class="w-full h-full object-cover">
     </div>
     <div class="absolute inset-0 bg-gradient-to-t from-[#1a1a1a]/95 via-[#1a1a1a]/70 to-[#1a1a1a]/40"></div>
-    <div class="relative z-10 max-w-[1400px] mx-auto px-6 pb-16 w-full">
-      <nav class="mb-6 fade-up" aria-label="Breadcrumb">
-        <ol class="flex items-center gap-2 text-sm text-gray-400">
-      
-        
-          <li class="text-gold">About Us</li>
+    <div class="relative z-10 max-w-[1400px] mx-auto px-6 w-full flex flex-col items-center">
+      <nav class="inline-block mb-6 fade-up" aria-label="Breadcrumb">
+        <ol class="flex items-center justify-center gap-2 bg-white text-[#1a1a1a] text-xs font-bold tracking-[0.2em] uppercase rounded-full px-6 py-2.5 shadow-md">
+          <li><a href="index.html" class="hover:text-[#a0722a] transition-colors">Home</a></li>
+          <li>
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </li>
+          <li class="text-[#a0722a]">About Us</li>
         </ol>
       </nav>
-      <h1 class="font-playfair text-5xl lg:text-6xl font-bold text-white mb-4 fade-up" style="transition-delay:0.1s">Our Story</h1>
-      <p class="font-cormorant text-xl text-gray-300 max-w-xl fade-up" style="transition-delay:0.2s">The journey of passion, craftsmanship, and an unwavering commitment to timeless fashion.</p>
+      <h1 class="font-playfair text-5xl sm:text-6xl lg:text-7xl xl:text-8xl leading-[1.05] mb-6 fade-up" style="color:#ffffff; font-weight:800; text-shadow:0 2px 20px rgba(0,0,0,0.7);">Our Story</h1>
+      <p class="font-cormorant text-xl sm:text-2xl mb-8 max-w-lg mx-auto leading-relaxed fade-up" style="color:#ffffff; font-weight:700; text-shadow:0 2px 14px rgba(0,0,0,0.8);">The journey of passion, craftsmanship, and an unwavering commitment to timeless fashion.</p>
     </div>
   </section>
 
@@ -54,10 +56,10 @@
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
         <div class="fade-left">
           <p class="text-gold text-xs uppercase tracking-[4px] font-semibold mb-4">Est. 2010</p>
-          <h2 class="font-playfair text-3xl lg:text-4xl font-bold text-gray-900 dark:text-white mb-8 leading-tight">
+          <h2 class="font-playfair text-3xl lg:text-4xl font-bold text-[#1a1a1a] dark:text-white mb-8 leading-tight">
             A Passion for Curated <span class="italic text-gold">Elegance</span>
           </h2>
-          <div class="space-y-5 text-gray-800 dark:text-gray-400 leading-relaxed">
+          <div class="space-y-5 text-[#1a1a1a] dark:text-white leading-relaxed font-medium">
             <p>
               Founded in 2010 in the heart of New York's fashion district, CrÃ¨me FaÃ§on began as a small atelier with a singular vision: to bridge the gap between haute couture artistry and wearable, everyday luxury.
             </p>
@@ -94,8 +96,8 @@
           <div class="w-16 h-16 bg-gold/10 rounded-2xl flex items-center justify-center mb-8">
             <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
           </div>
-          <h3 class="font-playfair text-2xl font-bold text-gray-900 dark:text-white mb-4">Our Mission</h3>
-          <p class="text-gray-800 dark:text-gray-400 leading-relaxed">
+          <h3 class="font-playfair text-2xl font-bold text-[#1a1a1a] dark:text-white mb-4">Our Mission</h3>
+          <p class="text-[#1a1a1a] dark:text-white leading-relaxed font-medium">
             To make exceptional fashion accessible by curating the world's finest clothing and accessories. We are committed to connecting discerning individuals with designers who share our dedication to quality, integrity, and sustainable practices.
           </p>
         </article>
@@ -105,8 +107,8 @@
           <div class="w-16 h-16 bg-gold/10 rounded-2xl flex items-center justify-center mb-8">
             <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
           </div>
-          <h3 class="font-playfair text-2xl font-bold text-gray-900 dark:text-white mb-4">Our Vision</h3>
-          <p class="text-gray-800 dark:text-gray-400 leading-relaxed">
+          <h3 class="font-playfair text-2xl font-bold text-[#1a1a1a] dark:text-white mb-4">Our Vision</h3>
+          <p class="text-[#1a1a1a] dark:text-white leading-relaxed font-medium">
             To become the world's most trusted destination for curated fashion â€” a place where style, substance, and sustainability converge. We envision a future where luxury is defined not by price, but by the story, craftsmanship, and care behind every garment.
           </p>
         </article>
@@ -119,7 +121,7 @@
     <div class="max-w-[1400px] mx-auto px-6">
       <div class="text-center mb-16 fade-up">
         <p class="text-gold text-xs uppercase tracking-[4px] font-semibold mb-3">What We Stand For</p>
-        <h2 class="font-playfair text-3xl lg:text-4xl font-bold text-gray-900 dark:text-white">Our Brand Values</h2>
+        <h2 class="font-playfair text-3xl lg:text-4xl font-bold text-[#1a1a1a] dark:text-white">Our Brand Values</h2>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
         <!-- Quality -->
@@ -127,8 +129,8 @@
           <div class="w-20 h-20 mx-auto mb-6 bg-gray-50 dark:bg-white/5 rounded-full flex items-center justify-center">
             <svg class="w-9 h-9 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
           </div>
-          <h3 class="font-playfair text-xl font-bold text-gray-900 dark:text-white mb-3">Quality</h3>
-          <p class="text-sm text-gray-700 dark:text-gray-400 leading-relaxed">Every product passes our rigorous quality standards. We partner only with artisans who share our obsession with perfection.</p>
+          <h3 class="font-playfair text-xl font-bold text-[#1a1a1a] dark:text-white mb-3">Quality</h3>
+          <p class="text-sm text-[#1a1a1a] dark:text-white leading-relaxed font-medium">Every product passes our rigorous quality standards. We partner only with artisans who share our obsession with perfection.</p>
         </article>
 
         <!-- Sustainability -->
@@ -136,8 +138,8 @@
           <div class="w-20 h-20 mx-auto mb-6 bg-gray-50 dark:bg-white/5 rounded-full flex items-center justify-center">
             <svg class="w-9 h-9 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
           </div>
-          <h3 class="font-playfair text-xl font-bold text-gray-900 dark:text-white mb-3">Sustainability</h3>
-          <p class="text-sm text-gray-700 dark:text-gray-400 leading-relaxed">From eco-friendly packaging to supporting ethical manufacturers, sustainability is woven into every decision we make.</p>
+          <h3 class="font-playfair text-xl font-bold text-[#1a1a1a] dark:text-white mb-3">Sustainability</h3>
+          <p class="text-sm text-[#1a1a1a] dark:text-white leading-relaxed font-medium">From eco-friendly packaging to supporting ethical manufacturers, sustainability is woven into every decision we make.</p>
         </article>
 
         <!-- Innovation -->
@@ -145,8 +147,8 @@
           <div class="w-20 h-20 mx-auto mb-6 bg-gray-50 dark:bg-white/5 rounded-full flex items-center justify-center">
             <svg class="w-9 h-9 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
           </div>
-          <h3 class="font-playfair text-xl font-bold text-gray-900 dark:text-white mb-3">Innovation</h3>
-          <p class="text-sm text-gray-700 dark:text-gray-400 leading-relaxed">We embrace new technologies and design philosophies to bring you fashion that pushes boundaries while honoring tradition.</p>
+          <h3 class="font-playfair text-xl font-bold text-[#1a1a1a] dark:text-white mb-3">Innovation</h3>
+          <p class="text-sm text-[#1a1a1a] dark:text-white leading-relaxed font-medium">We embrace new technologies and design philosophies to bring you fashion that pushes boundaries while honoring tradition.</p>
         </article>
 
         <!-- Inclusivity -->
@@ -154,8 +156,8 @@
           <div class="w-20 h-20 mx-auto mb-6 bg-gray-50 dark:bg-white/5 rounded-full flex items-center justify-center">
             <svg class="w-9 h-9 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
           </div>
-          <h3 class="font-playfair text-xl font-bold text-gray-900 dark:text-white mb-3">Inclusivity</h3>
-          <p class="text-sm text-gray-700 dark:text-gray-400 leading-relaxed">Fashion is for everyone. Our collections celebrate diversity in size, style, and identity â€” because beauty has no single definition.</p>
+          <h3 class="font-playfair text-xl font-bold text-[#1a1a1a] dark:text-white mb-3">Inclusivity</h3>
+          <p class="text-sm text-[#1a1a1a] dark:text-white leading-relaxed font-medium">Fashion is for everyone. Our collections celebrate diversity in size, style, and identity â€” because beauty has no single definition.</p>
         </article>
       </div>
     </div>
@@ -166,7 +168,7 @@
     <div class="max-w-[1400px] mx-auto px-6">
       <div class="text-center mb-16 fade-up">
         <p class="text-gold text-xs uppercase tracking-[4px] font-semibold mb-3">Our Journey</p>
-        <h2 class="font-playfair text-3xl lg:text-4xl font-bold text-gray-900 dark:text-white">Milestones That Defined Us</h2>
+        <h2 class="font-playfair text-3xl lg:text-4xl font-bold text-[#1a1a1a] dark:text-white">Milestones That Defined Us</h2>
       </div>
       <div class="max-w-3xl mx-auto">
         <!-- 2010 -->
@@ -176,8 +178,8 @@
           </div>
           <div class="bg-white dark:bg-[#1a1a1a] rounded-xl p-6 shadow-sm">
             <span class="text-gold text-xs font-semibold uppercase tracking-wider">2010</span>
-            <h3 class="font-playfair text-xl font-bold text-gray-900 dark:text-white mt-2 mb-2">The Beginning</h3>
-            <p class="text-sm text-gray-700 dark:text-gray-400 leading-relaxed">Opened our first flagship boutique in Manhattan's SoHo district with a curated collection of 200 pieces from 15 independent designers.</p>
+            <h3 class="font-playfair text-xl font-bold text-[#1a1a1a] dark:text-white mt-2 mb-2">The Beginning</h3>
+            <p class="text-sm text-[#1a1a1a] dark:text-white leading-relaxed font-medium">Opened our first flagship boutique in Manhattan's SoHo district with a curated collection of 200 pieces from 15 independent designers.</p>
           </div>
         </article>
 
@@ -188,8 +190,8 @@
           </div>
           <div class="bg-white dark:bg-[#1a1a1a] rounded-xl p-6 shadow-sm">
             <span class="text-gold text-xs font-semibold uppercase tracking-wider">2014</span>
-            <h3 class="font-playfair text-xl font-bold text-gray-900 dark:text-white mt-2 mb-2">Going Digital</h3>
-            <p class="text-sm text-gray-700 dark:text-gray-400 leading-relaxed">Launched our e-commerce platform, bringing our curated fashion experience to customers across 15 countries worldwide.</p>
+            <h3 class="font-playfair text-xl font-bold text-[#1a1a1a] dark:text-white mt-2 mb-2">Going Digital</h3>
+            <p class="text-sm text-[#1a1a1a] dark:text-white leading-relaxed font-medium">Launched our e-commerce platform, bringing our curated fashion experience to customers across 15 countries worldwide.</p>
           </div>
         </article>
 
@@ -200,8 +202,8 @@
           </div>
           <div class="bg-white dark:bg-[#1a1a1a] rounded-xl p-6 shadow-sm">
             <span class="text-gold text-xs font-semibold uppercase tracking-wider">2017</span>
-            <h3 class="font-playfair text-xl font-bold text-gray-900 dark:text-white mt-2 mb-2">In-House Label</h3>
-            <p class="text-sm text-gray-700 dark:text-gray-400 leading-relaxed">Introduced our own in-house label featuring handcrafted pieces made from sustainably sourced materials, marking our commitment to ethical fashion.</p>
+            <h3 class="font-playfair text-xl font-bold text-[#1a1a1a] dark:text-white mt-2 mb-2">In-House Label</h3>
+            <p class="text-sm text-[#1a1a1a] dark:text-white leading-relaxed font-medium">Introduced our own in-house label featuring handcrafted pieces made from sustainably sourced materials, marking our commitment to ethical fashion.</p>
           </div>
         </article>
 
@@ -212,8 +214,8 @@
           </div>
           <div class="bg-white dark:bg-[#1a1a1a] rounded-xl p-6 shadow-sm">
             <span class="text-gold text-xs font-semibold uppercase tracking-wider">2020</span>
-            <h3 class="font-playfair text-xl font-bold text-gray-900 dark:text-white mt-2 mb-2">Global Expansion</h3>
-            <p class="text-sm text-gray-700 dark:text-gray-400 leading-relaxed">Expanded operations to 30+ countries, opened showrooms in London and Paris, and grew our designer network to over 150 collaborators.</p>
+            <h3 class="font-playfair text-xl font-bold text-[#1a1a1a] dark:text-white mt-2 mb-2">Global Expansion</h3>
+            <p class="text-sm text-[#1a1a1a] dark:text-white leading-relaxed font-medium">Expanded operations to 30+ countries, opened showrooms in London and Paris, and grew our designer network to over 150 collaborators.</p>
           </div>
         </article>
 
@@ -224,8 +226,8 @@
           </div>
           <div class="bg-white dark:bg-[#1a1a1a] rounded-xl p-6 shadow-sm">
             <span class="text-gold text-xs font-semibold uppercase tracking-wider">2023</span>
-            <h3 class="font-playfair text-xl font-bold text-gray-900 dark:text-white mt-2 mb-2">Sustainability Pledge</h3>
-            <p class="text-sm text-gray-700 dark:text-gray-400 leading-relaxed">Achieved carbon-neutral certification and committed to 100% sustainable packaging. Launched our circular fashion program for garment recycling.</p>
+            <h3 class="font-playfair text-xl font-bold text-[#1a1a1a] dark:text-white mt-2 mb-2">Sustainability Pledge</h3>
+            <p class="text-sm text-[#1a1a1a] dark:text-white leading-relaxed font-medium">Achieved carbon-neutral certification and committed to 100% sustainable packaging. Launched our circular fashion program for garment recycling.</p>
           </div>
         </article>
 
@@ -236,8 +238,8 @@
           </div>
           <div class="bg-white dark:bg-[#1a1a1a] rounded-xl p-6 shadow-sm">
             <span class="text-gold text-xs font-semibold uppercase tracking-wider">2026</span>
-            <h3 class="font-playfair text-xl font-bold text-gray-900 dark:text-white mt-2 mb-2">The Future is Now</h3>
-            <p class="text-sm text-gray-700 dark:text-gray-400 leading-relaxed">Celebrating 16 years with over 200 designers, 50,000+ customers, and a vision to redefine what luxury fashion means for the next generation.</p>
+            <h3 class="font-playfair text-xl font-bold text-[#1a1a1a] dark:text-white mt-2 mb-2">The Future is Now</h3>
+            <p class="text-sm text-[#1a1a1a] dark:text-white leading-relaxed font-medium">Celebrating 16 years with over 200 designers, 50,000+ customers, and a vision to redefine what luxury fashion means for the next generation.</p>
           </div>
         </article>
       </div>
@@ -256,25 +258,25 @@
           <div class="mb-4">
             <span class="counter font-playfair text-4xl lg:text-5xl font-bold text-gold" data-target="15000" data-suffix="+">0</span>
           </div>
-          <p class="text-sm text-gray-400 uppercase tracking-wider">Products Curated</p>
+          <p class="text-sm text-[#1a1a1a] uppercase tracking-wider font-medium">Products Curated</p>
         </div>
         <div class="text-center fade-up" style="transition-delay:0.1s">
           <div class="mb-4">
             <span class="counter font-playfair text-4xl lg:text-5xl font-bold text-gold" data-target="50000" data-suffix="+">0</span>
           </div>
-          <p class="text-sm text-gray-400 uppercase tracking-wider">Happy Customers</p>
+          <p class="text-sm text-[#1a1a1a] uppercase tracking-wider font-medium">Happy Customers</p>
         </div>
         <div class="text-center fade-up" style="transition-delay:0.2s">
           <div class="mb-4">
             <span class="counter font-playfair text-4xl lg:text-5xl font-bold text-gold" data-target="200" data-suffix="+">0</span>
           </div>
-          <p class="text-sm text-gray-400 uppercase tracking-wider">Designer Partners</p>
+          <p class="text-sm text-[#1a1a1a] uppercase tracking-wider font-medium">Designer Partners</p>
         </div>
         <div class="text-center fade-up" style="transition-delay:0.3s">
           <div class="mb-4">
             <span class="counter font-playfair text-4xl lg:text-5xl font-bold text-gold" data-target="30" data-suffix="+">0</span>
           </div>
-          <p class="text-sm text-gray-400 uppercase tracking-wider">Countries Served</p>
+          <p class="text-sm text-[#1a1a1a] uppercase tracking-wider font-medium">Countries Served</p>
         </div>
       </div>
     </div>
@@ -285,7 +287,7 @@
     <div class="max-w-[1400px] mx-auto px-6">
       <div class="text-center mb-16 fade-up">
         <p class="text-gold text-xs uppercase tracking-[4px] font-semibold mb-3">The People Behind the Brand</p>
-        <h2 class="font-playfair text-3xl lg:text-4xl font-bold text-gray-900 dark:text-white">Meet Our Team</h2>
+        <h2 class="font-playfair text-3xl lg:text-4xl font-bold text-[#1a1a1a] dark:text-white">Meet Our Team</h2>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
         <!-- Team Member 1 -->
@@ -301,7 +303,7 @@
               </a>
             </div>
           </div>
-          <h3 class="font-playfair text-lg font-bold text-gray-900 dark:text-white">Isabella Chen</h3>
+          <h3 class="font-playfair text-lg font-bold text-[#1a1a1a] dark:text-white">Isabella Chen</h3>
           <p class="text-xs text-gold uppercase tracking-wider mt-1">Founder & Creative Director</p>
         </article>
 
@@ -318,7 +320,7 @@
               </a>
             </div>
           </div>
-          <h3 class="font-playfair text-lg font-bold text-gray-900 dark:text-white">Marcus Thompson</h3>
+          <h3 class="font-playfair text-lg font-bold text-[#1a1a1a] dark:text-white">Marcus Thompson</h3>
           <p class="text-xs text-gold uppercase tracking-wider mt-1">Head of Buying</p>
         </article>
 
@@ -335,7 +337,7 @@
               </a>
             </div>
           </div>
-          <h3 class="font-playfair text-lg font-bold text-gray-900 dark:text-white">Amara Okafor</h3>
+          <h3 class="font-playfair text-lg font-bold text-[#1a1a1a] dark:text-white">Amara Okafor</h3>
           <p class="text-xs text-gold uppercase tracking-wider mt-1">Lead Designer</p>
         </article>
 
@@ -352,7 +354,7 @@
               </a>
             </div>
           </div>
-          <h3 class="font-playfair text-lg font-bold text-gray-900 dark:text-white">Daniel Park</h3>
+          <h3 class="font-playfair text-lg font-bold text-[#1a1a1a] dark:text-white">Daniel Park</h3>
           <p class="text-xs text-gold uppercase tracking-wider mt-1">E-Commerce Director</p>
         </article>
       </div>
@@ -368,18 +370,22 @@
     <div class="relative z-10 max-w-[1400px] mx-auto px-6 text-center">
       <div class="max-w-3xl mx-auto fade-up">
         <svg class="w-12 h-12 text-gold mx-auto mb-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
-        <h2 class="font-playfair text-3xl lg:text-5xl font-bold text-white mb-6 leading-tight">
-          Our Promise to <span class="italic text-gold">You</span>
+        <h2 class="font-playfair text-3xl lg:text-5xl font-bold text-[#ffffff] mb-6 leading-tight">
+          Our Promise to <span class="italic text-[#a0722a]">You</span>
         </h2>
-        <p class="font-cormorant text-xl text-gray-300 leading-relaxed mb-4">
-          Every stitch, every fabric, every detail â€” crafted with intention. We promise to deliver not just clothing, but confidence, quality, and an experience that makes you feel extraordinary.
+        <p class="font-cormorant text-xl lg:text-2xl text-[#ffffff] font-medium leading-relaxed mb-4">
+          Every stitch, every fabric, every detail — crafted with intention. We promise to deliver not just clothing, but confidence, quality, and an experience that makes you feel extraordinary.
         </p>
-        <p class="font-cormorant text-xl text-gray-300 leading-relaxed mb-10">
+        <p class="font-cormorant text-xl lg:text-2xl text-[#ffffff] font-medium leading-relaxed mb-10">
           From the moment you discover us to the day you wear your piece, our commitment to excellence never wavers.
         </p>
         <div class="flex flex-wrap justify-center gap-6">
-          <a href="shop.html" class="btn-gold"><span>Explore Our Collection</span></a>
-          <a href="contact.html" class="btn-secondary"><span>Get in Touch</span></a>
+          <a href="shop.html" class="group inline-flex items-center justify-center gap-2 px-8 sm:px-10 py-3.5 sm:py-4 bg-[#a0722a] text-white text-xs font-semibold uppercase tracking-[0.15em] rounded-full hover:bg-[#8a5e1a] transition-all duration-300 shadow-lg shadow-[#a0722a]/20">
+            Explore Our Collection
+          </a>
+          <a href="contact.html" class="inline-flex items-center justify-center gap-2 px-8 sm:px-10 py-3.5 sm:py-4 border border-white/30 text-white text-xs font-semibold uppercase tracking-[0.15em] rounded-full hover:bg-white/10 hover:border-white/50 transition-all duration-300 backdrop-blur-sm">
+            Get in Touch
+          </a>
         </div>
       </div>
     </div>

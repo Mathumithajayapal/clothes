@@ -1,4 +1,4 @@
-function renderFooter() {
+﻿function renderFooter() {
   const styleTag = document.getElementById('footerExtraStyles') || document.createElement('style');
   styleTag.id = 'footerExtraStyles';
   styleTag.textContent = `
@@ -8,7 +8,7 @@ function renderFooter() {
     #site-footer .footer-desc { color: rgba(255,255,255,0.5); }
     #site-footer .footer-heading { color: #ffffff; }
     #site-footer .footer-link { color: rgba(255,255,255,0.5); }
-    #site-footer .footer-link:hover { color: #c9a96e; }
+    #site-footer .footer-link:hover { color: #a0722a; }
     #site-footer .footer-divider { border-color: rgba(255,255,255,0.07); }
     #site-footer .footer-contact-text { color: rgba(255,255,255,0.5); }
     #site-footer .footer-copyright { color: rgba(255,255,255,0.4); }
@@ -18,9 +18,9 @@ function renderFooter() {
       color: rgba(255,255,255,0.45);
     }
     #site-footer .footer-social-icon:hover {
-      background: rgba(201,169,110,0.15);
-      border-color: rgba(201,169,110,0.4);
-      color: #c9a96e;
+      background: rgba(160,114,42,0.15);
+      border-color: rgba(160,114,42,0.4);
+      color: #a0722a;
     }
     #site-footer .footer-payment-card {
       background: rgba(255,255,255,0.06);
@@ -34,8 +34,8 @@ function renderFooter() {
     }
     #site-footer .footer-newsletter-input::placeholder { color: rgba(255,255,255,0.4); }
     #site-footer .footer-newsletter-input:focus {
-      border-color: #c9a96e;
-      box-shadow: 0 0 0 2px rgba(201,169,110,0.12);
+      border-color: #a0722a;
+      box-shadow: 0 0 0 2px rgba(160,114,42,0.12);
       background: rgba(255,255,255,0.1);
     }
 
@@ -50,7 +50,7 @@ function renderFooter() {
   const footerHTML = `
   <footer id="site-footer">
     <!-- Top gradient line -->
-    <div class="h-px bg-gradient-to-r from-transparent via-[#c9a96e]/20 to-transparent dark:from-transparent dark:via-[#c9a96e]/10 dark:to-transparent"></div>
+    <div class="h-px bg-gradient-to-r from-transparent via-[#a0722a]/20 to-transparent dark:from-transparent dark:via-[#a0722a]/10 dark:to-transparent"></div>
 
     <div class="max-w-[1400px] mx-auto px-5 sm:px-6 lg:px-8 pt-14 sm:pt-16 lg:pt-20 pb-8">
 
@@ -60,7 +60,7 @@ function renderFooter() {
         <!-- Brand Column -->
         <div class="sm:col-span-2 lg:col-span-4">
           <a href="index.html" class="flex items-center gap-1 flex-shrink-0 min-w-0 mb-5 sm:mb-6">
-            <span class="font-playfair text-[40px] font-extrabold footer-brand-text tracking-tight">C<span class="text-[#c9a96e]">F</span>B</span>
+            <span class="font-playfair text-[40px] font-extrabold footer-brand-text tracking-tight">C<span class="text-[#a0722a]">F</span>B</span>
             <span class="inline-block text-[12px] uppercase tracking-[5px] sm:tracking-[5px] font-black footer-brand-sub ml-1 sm:ml-2 mt-1 whitespace-nowrap">Crème Façon</span>
           </a>
           <p class="footer-desc text-sm leading-relaxed mb-6 sm:mb-7 max-w-xs lg:max-w-[280px]">Curating the finest fashion pieces from world-renowned designers. Exclusive clothing, accessories, and lifestyle products that define modern elegance.</p>
@@ -125,7 +125,7 @@ function renderFooter() {
           <p class="footer-desc text-sm mb-5 leading-relaxed">Subscribe for exclusive offers, new arrivals, and fashion inspiration.</p>
           <form class="flex gap-2" onsubmit="event.preventDefault();">
             <input type="email" placeholder="Your email" class="footer-newsletter-input flex-1 min-w-0 rounded-lg px-4 py-2.5 text-sm focus:outline-none transition-all">
-            <button type="submit" class="bg-[#c9a96e] hover:bg-[#b8923a] text-white px-5 py-2.5 rounded-lg text-xs font-semibold uppercase tracking-wider transition-all duration-300 flex-shrink-0 shadow-lg shadow-[#c9a96e]/20 hover:shadow-[#c9a96e]/30">
+            <button type="submit" class="bg-[#a0722a] hover:bg-[#8a5e1a] text-white px-5 py-2.5 rounded-lg text-xs font-semibold uppercase tracking-wider transition-all duration-300 flex-shrink-0 shadow-lg shadow-[#a0722a]/20 hover:shadow-[#a0722a]/30">
               Join
             </button>
           </form>
@@ -137,15 +137,15 @@ function renderFooter() {
       <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-5 sm:gap-6 py-7 sm:py-8 footer-divider border-b">
         <div class="flex flex-col sm:flex-row sm:flex-wrap items-start sm:items-center gap-4 sm:gap-6 text-sm">
           <span class="footer-contact-text flex items-center gap-2.5">
-            <svg class="w-4 h-4 text-[#c9a96e] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            <svg class="w-4 h-4 text-[#a0722a] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
             123 Fashion Avenue, New York, NY 10001
           </span>
           <span class="footer-contact-text flex items-center gap-2.5">
-            <svg class="w-4 h-4 text-[#c9a96e] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            <svg class="w-4 h-4 text-[#a0722a] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
             +1 (555) 123-4567
           </span>
           <span class="footer-contact-text flex items-center gap-2.5">
-            <svg class="w-4 h-4 text-[#c9a96e] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            <svg class="w-4 h-4 text-[#a0722a] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
             <span class="truncate max-w-[200px] sm:max-w-none">hello@cremefacon.com</span>
           </span>
         </div>

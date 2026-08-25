@@ -2,7 +2,7 @@
 
 :root {
   --primary: #1a1a1a;
-  --secondary: #c9a96e;
+  --secondary: #a0722a;
   --accent: #8b6f47;
   --bg-light: #ffffff;
   --bg-dark: #0f0f0f;
@@ -13,8 +13,8 @@
   --gray-300: #d4d4d4;
   --gray-600: #525252;
   --gray-800: #262626;
-  --gold: #c9a96e;
-  --gold-dark: #b8943f;
+  --gold: #a0722a;
+  --gold-dark: #8a5e1a;
   --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 

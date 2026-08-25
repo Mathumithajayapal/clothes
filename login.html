@@ -1,15 +1,15 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login | CrÃ¨me FaÃ§on</title>
+    <title>Login | Crème Façon</title>
       <link rel="shortcut icon" href="images/logo.jpg" type="image/x-icon">
     <script src="tailwindcss.js"></script>
     <script>
         tailwind.config = {
             darkMode: 'class',
-            theme: { extend: { fontFamily: { playfair: ['Playfair Display', 'serif'], cormorant: ['Cormorant Garamond', 'serif'] }, colors: { gold: '#c9a96e' } } }
+            theme: { extend: { fontFamily: { playfair: ['Playfair Display', 'serif'], cormorant: ['Cormorant Garamond', 'serif'] }, colors: { gold: '#a0722a' } } }
         }
     </script>
     <style>
@@ -34,7 +34,7 @@
         }
         .form-input::placeholder { color: #9ca3af; }
         .form-input:focus {
-            border-color: #c9a96e;
+            border-color: #a0722a;
             box-shadow: 0 0 0 3px rgba(201,169,110,0.12);
             background: #ffffff;
         }
@@ -46,7 +46,7 @@
         .dark .form-input::placeholder { color: rgba(255,255,255,0.45); }
         .dark .form-input:focus {
             background: rgba(255,255,255,0.12);
-            border-color: #c9a96e;
+            border-color: #a0722a;
             box-shadow: 0 0 0 3px rgba(201,169,110,0.15);
         }
         .social-icon {
@@ -55,8 +55,8 @@
             color: #374151;
         }
         .social-icon:hover {
-            background: #c9a96e;
-            border-color: #c9a96e;
+            background: #a0722a;
+            border-color: #a0722a;
             color: #ffffff;
         }
         .dark .social-icon {
@@ -67,7 +67,7 @@
         .dark .social-icon:hover {
             background: rgba(201,169,110,0.2);
             border-color: rgba(201,169,110,0.5);
-            color: #c9a96e;
+            color: #a0722a;
         }
     </style>
     <link rel="stylesheet" href="css/style.css">
@@ -83,11 +83,11 @@
 
         <!-- Theme Toggles -->
         <div class="fixed top-5 right-5 sm:top-6 sm:right-6 z-50 flex items-center gap-3">
-            <button onclick="toggleDarkMode()" class="w-10 h-10 flex items-center justify-center rounded-full bg-white/80 dark:bg-white/10 border border-gray-200 dark:border-white/15 text-gray-800 dark:text-gray-300 hover:text-gold dark:hover:text-gold hover:border-gold/40 dark:hover:border-gold/40 transition-all shadow-sm" title="Toggle Dark Mode">
+            <button onclick="toggleDarkMode()" class="w-10 h-10 flex items-center justify-center rounded-full bg-white/80 dark:bg-white/10 border border-gray-200 dark:border-white/15 text-[#1a1a1a] dark:text-white hover:text-gold dark:hover:text-gold hover:border-gold/40 dark:hover:border-gold/40 transition-all shadow-sm font-medium" title="Toggle Dark Mode">
                 <svg class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
                 <svg class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
             </button>
-            <button onclick="toggleRTL()" class="h-10 px-4 flex items-center justify-center text-xs font-semibold uppercase tracking-wider rounded-full bg-white/80 dark:bg-white/10 border border-gray-200 dark:border-white/15 text-gray-800 dark:text-gray-300 hover:text-gold dark:hover:text-gold hover:border-gold/40 dark:hover:border-gold/40 transition-all shadow-sm" title="Toggle text direction">
+            <button onclick="toggleRTL()" class="h-10 px-4 flex items-center justify-center text-xs font-bold uppercase tracking-wider rounded-full bg-white/80 dark:bg-white/10 border border-gray-200 dark:border-white/15 text-[#1a1a1a] dark:text-white hover:text-gold dark:hover:text-gold hover:border-gold/40 dark:hover:border-gold/40 transition-all shadow-sm" title="Toggle text direction">
                 <span id="rtlToggleLabel">RTL</span>
             </button>
         </div>
@@ -96,39 +96,39 @@
         <div class="relative z-10 w-full max-w-[420px]">
             <div class="glass rounded-2xl sm:rounded-3xl p-7 sm:p-9 shadow-xl dark:shadow-2xl dark:shadow-black/30">
                 <!-- Logo -->
-                <div class="text-center mb-7">
-                    <a href="index.html" class="inline-flex flex-col items-center gap-2">
-                        <span class="font-playfair text-3xl sm:text-[2rem] font-bold tracking-tight text-[#1a1a1a] dark:text-white">C<span class="text-[#c9a96e]">F</span>B</span>
-                        <span class="font-playfair text-sm sm:text-[0.95rem] text-gray-800 dark:text-gray-500 font-medium tracking-wide whitespace-nowrap">CrÃ¨me FaÃ§on</span>
+                <div class="text-center mb-7 flex justify-center">
+                    <a href="index.html" class="flex items-center gap-1 flex-shrink-0 min-w-0">
+                        <span class="font-playfair text-[40px] font-extrabold text-[#1a1a1a] dark:text-white tracking-tight">C<span class="text-[#a0722a]">F</span>B</span>
+                        <span class="inline-block text-[12px] uppercase tracking-[5px] sm:tracking-[5px] font-black text-[#1a1a1a] dark:text-white ml-1 sm:ml-2 mt-1 whitespace-nowrap">Crème Façon</span>
                     </a>
                 </div>
 
                 <!-- Heading -->
                 <div class="text-center mb-7">
                     <h1 class="font-playfair text-2xl sm:text-[1.75rem] font-bold mb-1.5 text-[#1a1a1a] dark:text-white">Welcome Back</h1>
-                    <p class="text-gray-700 dark:text-gray-400 text-sm">Sign in to your account</p>
+                    <p class="text-[#1a1a1a] dark:text-white text-sm font-medium">Sign in to your account</p>
                 </div>
 
                 <!-- Form -->
                 <form class="space-y-4 sm:space-y-[1.15rem]">
                     <div>
-                        <label class="block text-xs font-semibold mb-2 uppercase tracking-wider text-gray-700 dark:text-gray-300">Email Address</label>
+                        <label class="block text-xs font-bold mb-2 uppercase tracking-wider text-[#1a1a1a] dark:text-white">Email Address</label>
                         <input type="email" placeholder="john@example.com" class="form-input w-full rounded-xl px-4 py-3 text-sm focus:outline-none transition-all">
                     </div>
                     <div>
-                        <label class="block text-xs font-semibold mb-2 uppercase tracking-wider text-gray-700 dark:text-gray-300">Password</label>
+                        <label class="block text-xs font-bold mb-2 uppercase tracking-wider text-[#1a1a1a] dark:text-white">Password</label>
                         <input type="password" placeholder="Enter your password" class="form-input w-full rounded-xl px-4 py-3 text-sm focus:outline-none transition-all">
                     </div>
 
                     <div class="flex items-center justify-between pt-0.5">
                         <label class="flex items-center gap-2 cursor-pointer">
                             <input type="checkbox" class="w-4 h-4 rounded border-gray-300 dark:border-gray-600 bg-white dark:bg-transparent text-gold focus:ring-gold focus:ring-offset-0 cursor-pointer">
-                            <span class="text-xs text-gray-800 dark:text-gray-400">Remember Me</span>
+                            <span class="text-xs text-[#1a1a1a] dark:text-white font-medium">Remember Me</span>
                         </label>
-                        <a href="#" class="text-xs text-gold hover:text-[#b8923a] dark:hover:text-gold/80 transition-colors font-medium">Forgot Password?</a>
+                        <a href="#" class="text-xs text-gold hover:text-[#8a5e1a] dark:hover:text-gold/80 transition-colors font-medium">Forgot Password?</a>
                     </div>
 
-                    <button type="submit" class="w-full bg-gold text-white py-3 rounded-xl font-semibold hover:bg-[#b8923a] transition-all duration-300 tracking-wider uppercase text-xs sm:text-sm shadow-lg shadow-gold/20 hover:shadow-gold/30">
+                    <button type="submit" class="w-full bg-gold text-white py-3 rounded-xl font-semibold hover:bg-[#8a5e1a] transition-all duration-300 tracking-wider uppercase text-xs sm:text-sm shadow-lg shadow-gold/20 hover:shadow-gold/30">
                         Sign In
                     </button>
                 </form>
@@ -136,7 +136,7 @@
                 <!-- Divider -->
                 <div class="flex items-center gap-4 my-6 sm:my-7">
                     <div class="flex-1 h-px bg-gray-200 dark:bg-white/10"></div>
-                    <span class="text-xs text-gray-800 dark:text-gray-500 uppercase tracking-wider">or</span>
+                    <span class="text-xs text-[#1a1a1a] dark:text-white uppercase tracking-wider font-medium">or</span>
                     <div class="flex-1 h-px bg-gray-200 dark:bg-white/10"></div>
                 </div>
 
@@ -154,8 +154,8 @@
                 </div>
 
                 <!-- Register Link -->
-                <p class="text-center mt-7 text-sm text-gray-700 dark:text-gray-400">
-                    Don't have an account? <a href="signup.html" class="text-gold hover:text-[#b8923a] dark:hover:text-gold/80 transition-colors font-medium">Register</a>
+                <p class="text-center mt-7 text-sm text-[#1a1a1a] dark:text-white font-medium">
+                    Don't have an account? <a href="signup.html" class="text-gold hover:text-[#8a5e1a] dark:hover:text-gold/80 transition-colors font-medium">Register</a>
                 </p>
             </div>
         </div>

@@ -16,7 +16,7 @@
             cormorant: ['Cormorant Garamond', 'serif']
           },
           colors: {
-            gold: '#c9a96e'
+            gold: '#a0722a'
           }
         }
       }
@@ -30,20 +30,24 @@
 <body class="bg-white dark:bg-[#0f0f0f] text-[#1a1a1a] dark:text-white font-['Inter',sans-serif]">
 
   <!-- Hero Section -->
-  <section class="relative h-[80vh] sm:h-[85vh] lg:h-[90vh] flex items-center justify-center overflow-hidden">
+  <section class="relative h-screen flex items-center justify-center overflow-hidden text-center">
     <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('images/collection1.jpg');"></div>
     <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80"></div>
     <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-black/60"></div>
     <div class="relative z-10 text-center max-w-3xl mx-auto px-6 sm:px-8">
-      <nav class="flex items-center justify-center gap-2 text-[0.65rem] sm:text-xs text-white/40 mb-6 sm:mb-8 uppercase tracking-[0.2em]">
-        <a href="index.html" class="hover:text-[#c9a96e] transition-colors">Home</a>
-        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-        <span class="text-white/70">Collections</span>
+      <nav class="inline-block mb-6 fade-up" aria-label="Breadcrumb">
+        <ol class="flex items-center justify-center gap-2 bg-white text-[#1a1a1a] text-xs font-bold tracking-[0.2em] uppercase rounded-full px-6 py-2.5 shadow-md">
+          <li><a href="index.html" class="hover:text-[#a0722a] transition-colors">Home</a></li>
+          <li>
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+          </li>
+          <li class="text-[#a0722a]">Collections</li>
+        </ol>
       </nav>
-      <h1 class="font-playfair text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.1] mb-5 sm:mb-6" style="text-shadow: 0 2px 20px rgba(0,0,0,0.3);">Our Collections</h1>
-      <p class="text-white/60 text-sm sm:text-base md:text-lg font-light tracking-wide max-w-xl mx-auto mb-8 sm:mb-10 leading-relaxed">Discover curated styles for every occasion, meticulously crafted for the discerning connoisseur.</p>
+      <h1 class="font-playfair text-5xl sm:text-6xl lg:text-7xl xl:text-8xl leading-[1.05] mb-6 fade-up" style="color:#ffffff; font-weight:800; text-shadow:0 2px 20px rgba(0,0,0,0.7);">Our Collections</h1>
+      <p class="font-cormorant text-xl sm:text-2xl mb-8 max-w-lg mx-auto leading-relaxed fade-up" style="color:#ffffff; font-weight:700; text-shadow:0 2px 14px rgba(0,0,0,0.8);">Discover curated styles for every occasion, meticulously crafted for the discerning connoisseur.</p>
       <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
-        <a href="#collections-grid" class="group inline-flex items-center gap-2 px-8 sm:px-10 py-3.5 sm:py-4 bg-[#c9a96e] text-white text-xs font-semibold uppercase tracking-[0.15em] rounded-full hover:bg-[#b8923a] transition-all duration-300 shadow-lg shadow-[#c9a96e]/20">
+        <a href="#collections-grid" class="group inline-flex items-center gap-2 px-8 sm:px-10 py-3.5 sm:py-4 bg-[#a0722a] text-white text-xs font-semibold uppercase tracking-[0.15em] rounded-full hover:bg-[#8a5e1a] transition-all duration-300 shadow-lg shadow-[#a0722a]/20">
           Browse All
           <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
         </a>
@@ -52,23 +56,23 @@
         </a>
       </div>
     </div>
-    <div class="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c9a96e]/50 to-transparent"></div>
+    <div class="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#a0722a]/50 to-transparent"></div>
   </section>
 
   <!-- Price Range Section -->
   <section class="py-16 sm:py-20 md:py-24 lg:py-28 bg-gray-50/50 dark:bg-[#0a0a0a]/80">
     <div class="max-w-[1400px] mx-auto px-4 sm:px-6">
       <div class="text-center mb-12 sm:mb-16 md:mb-20">
-        <span class="inline-block text-[#c9a96e] text-[0.65rem] sm:text-[0.7rem] font-bold uppercase tracking-[0.3em] mb-3 sm:mb-4">Shop by Budget</span>
+        <span class="inline-block text-[#a0722a] text-[0.65rem] sm:text-[0.7rem] font-bold uppercase tracking-[0.3em] mb-3 sm:mb-4">Shop by Budget</span>
         <h2 class="font-playfair text-3xl sm:text-4xl md:text-5xl font-bold text-[#1a1a1a] dark:text-white leading-tight mb-3 sm:mb-4">Find Your Perfect Price</h2>
-        <p class="text-gray-700 dark:text-gray-400 text-sm sm:text-base font-light tracking-wide max-w-xl mx-auto">Explore our collections across every price point, from accessible essentials to investment pieces.</p>
+        <p class="text-[#1a1a1a] dark:text-white text-sm sm:text-base font-normal tracking-wide max-w-xl mx-auto">Explore our collections across every price point, from accessible essentials to investment pieces.</p>
       </div>
 
       <!-- 3 Column Grid Setup -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 max-w-6xl mx-auto">
 
         <!-- Card 1: Under 1499 -->
-        <div class="group relative flex flex-col h-full bg-white dark:bg-[#1a1a1a] rounded-2xl sm:rounded-3xl overflow-hidden border border-gray-100 dark:border-gray-800/60 hover:border-[#c9a96e]/30 dark:hover:border-[#c9a96e]/30 transition-all duration-500 hover:shadow-xl hover:shadow-[#c9a96e]/5">
+        <div class="group relative flex flex-col h-full bg-white dark:bg-[#1a1a1a] rounded-2xl sm:rounded-3xl overflow-hidden border border-gray-100 dark:border-gray-800/60 hover:border-[#a0722a]/30 dark:hover:border-[#a0722a]/30 transition-all duration-500 hover:shadow-xl hover:shadow-[#a0722a]/5">
           <div class="relative aspect-[4/3] overflow-hidden">
             <img src="images/collection3.jpg" alt="Under 1499" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
             <div class="absolute inset-0 bg-gradient-to-t from-[#1a1a1a]/80 via-[#1a1a1a]/30 to-transparent"></div>
@@ -80,14 +84,14 @@
             </div>
 
             <div class="absolute top-4 right-4 w-10 h-10 bg-white/90 dark:bg-[#1a1a1a]/90 backdrop-blur-sm rounded-full flex items-center justify-center">
-              <svg class="w-5 h-5 text-[#c9a96e]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <svg class="w-5 h-5 text-[#a0722a]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
             </div>
           </div>
           <div class="p-6 md:p-7 flex flex-col flex-grow">
-            <span class="text-[0.6rem] text-[#c9a96e] font-bold uppercase tracking-[0.2em] mb-1.5 block">Starter Collection</span>
+            <span class="text-[0.6rem] text-[#a0722a] font-bold uppercase tracking-[0.2em] mb-1.5 block">Starter Collection</span>
             <h3 class="font-playfair text-xl font-bold text-[#1a1a1a] dark:text-white mb-2">Essential Style</h3>
-            <p class="text-gray-700 dark:text-gray-600 dark:text-gray-400 text-xs sm:text-[0.8rem] leading-relaxed mb-5">Affordable style essentials. Trendy pieces that don't compromise on quality.</p>
-            <a href="shop.html" class="group/btn mt-auto w-fit inline-flex items-center gap-2 text-[#1a1a1a] dark:text-white text-[0.65rem] sm:text-[0.7rem] font-bold uppercase tracking-[0.18em] hover:text-[#c9a96e] dark:hover:text-[#c9a96e] transition-colors duration-300">
+            <p class="text-[#1a1a1a] dark:text-white dark:text-white text-xs sm:text-[0.8rem] leading-relaxed mb-5 font-medium">Affordable style essentials. Trendy pieces that don't compromise on quality.</p>
+            <a href="shop.html" class="group/btn mt-auto w-fit inline-flex items-center gap-2 text-[#1a1a1a] dark:text-white text-[0.65rem] sm:text-[0.7rem] font-bold uppercase tracking-[0.18em] hover:text-[#a0722a] dark:hover:text-[#a0722a] transition-colors duration-300">
               Explore
               <svg class="w-3.5 h-3.5 group-hover/btn:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
             </a>
@@ -95,9 +99,9 @@
         </div>
 
         <!-- Card 2: 1500 - 3999 (Most Popular Highlighted) -->
-        <div class="group relative flex flex-col h-full bg-white dark:bg-[#1a1a1a] rounded-2xl sm:rounded-3xl overflow-hidden border-2 border-[#c9a96e]/40 dark:border-[#c9a96e]/40 transition-all duration-500 hover:shadow-2xl hover:shadow-[#c9a96e]/10 transform md:-translate-y-2">
+        <div class="group relative flex flex-col h-full bg-white dark:bg-[#1a1a1a] rounded-2xl sm:rounded-3xl overflow-hidden border-2 border-[#a0722a]/40 dark:border-[#a0722a]/40 transition-all duration-500 hover:shadow-2xl hover:shadow-[#a0722a]/10 transform md:-translate-y-2">
           <!-- Top Tag for Most Popular -->
-          <div class="absolute top-0 inset-x-0 bg-[#c9a96e] text-[#1a1a1a] text-center text-[0.6rem] font-bold uppercase tracking-[0.2em] py-1 z-10">
+          <div class="absolute top-0 inset-x-0 bg-[#a0722a] text-[#1a1a1a] text-center text-[0.6rem] font-bold uppercase tracking-[0.2em] py-1 z-10">
             Most Popular
           </div>
           
@@ -112,14 +116,14 @@
             </div>
 
             <div class="absolute top-8 right-4 w-10 h-10 bg-white/90 dark:bg-[#1a1a1a]/90 backdrop-blur-sm rounded-full flex items-center justify-center">
-              <svg class="w-5 h-5 text-[#c9a96e]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+              <svg class="w-5 h-5 text-[#a0722a]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
             </div>
           </div>
           <div class="p-6 md:p-7 flex flex-col flex-grow">
-            <span class="text-[0.6rem] text-[#c9a96e] font-bold uppercase tracking-[0.2em] mb-1.5 block">Trending Choice</span>
+            <span class="text-[0.6rem] text-[#a0722a] font-bold uppercase tracking-[0.2em] mb-1.5 block">Trending Choice</span>
             <h3 class="font-playfair text-xl font-bold text-[#1a1a1a] dark:text-white mb-2">Mid-Range Luxury</h3>
-            <p class="text-gray-700 dark:text-gray-600 dark:text-gray-400 text-xs sm:text-[0.8rem] leading-relaxed mb-5">Elevated everyday wear. Premium fabrics and refined silhouettes at accessible luxury.</p>
-            <a href="shop.html" class="group/btn mt-auto w-fit inline-flex items-center gap-2 text-[#1a1a1a] dark:text-white text-[0.65rem] sm:text-[0.7rem] font-bold uppercase tracking-[0.18em] hover:text-[#c9a96e] dark:hover:text-[#c9a96e] transition-colors duration-300">
+            <p class="text-[#1a1a1a] dark:text-white dark:text-white text-xs sm:text-[0.8rem] leading-relaxed mb-5 font-medium">Elevated everyday wear. Premium fabrics and refined silhouettes at accessible luxury.</p>
+            <a href="shop.html" class="group/btn mt-auto w-fit inline-flex items-center gap-2 text-[#1a1a1a] dark:text-white text-[0.65rem] sm:text-[0.7rem] font-bold uppercase tracking-[0.18em] hover:text-[#a0722a] dark:hover:text-[#a0722a] transition-colors duration-300">
               Explore
               <svg class="w-3.5 h-3.5 group-hover/btn:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
             </a>
@@ -127,7 +131,7 @@
         </div>
 
         <!-- Card 3: 4000+ -->
-        <div class="group relative flex flex-col h-full bg-white dark:bg-[#1a1a1a] rounded-2xl sm:rounded-3xl overflow-hidden border border-gray-100 dark:border-gray-800/60 hover:border-[#c9a96e]/30 dark:hover:border-[#c9a96e]/30 transition-all duration-500 hover:shadow-xl hover:shadow-[#c9a96e]/5">
+        <div class="group relative flex flex-col h-full bg-white dark:bg-[#1a1a1a] rounded-2xl sm:rounded-3xl overflow-hidden border border-gray-100 dark:border-gray-800/60 hover:border-[#a0722a]/30 dark:hover:border-[#a0722a]/30 transition-all duration-500 hover:shadow-xl hover:shadow-[#a0722a]/5">
           <div class="relative aspect-[4/3] overflow-hidden">
             <img src="images/collection5.jpg" alt="4000 and above" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
             <div class="absolute inset-0 bg-gradient-to-t from-[#1a1a1a]/80 via-[#1a1a1a]/30 to-transparent"></div>
@@ -139,14 +143,14 @@
             </div>
 
             <div class="absolute top-4 right-4 w-10 h-10 bg-white/90 dark:bg-[#1a1a1a]/90 backdrop-blur-sm rounded-full flex items-center justify-center">
-              <svg class="w-5 h-5 text-[#c9a96e]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+              <svg class="w-5 h-5 text-[#a0722a]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
             </div>
           </div>
           <div class="p-6 md:p-7 flex flex-col flex-grow">
-            <span class="text-[0.6rem] text-[#c9a96e] font-bold uppercase tracking-[0.2em] mb-1.5 block">Premium Collection</span>
+            <span class="text-[0.6rem] text-[#a0722a] font-bold uppercase tracking-[0.2em] mb-1.5 block">Premium Collection</span>
             <h3 class="font-playfair text-xl font-bold text-[#1a1a1a] dark:text-white mb-2">Exclusive Luxury</h3>
-            <p class="text-gray-700 dark:text-gray-600 dark:text-gray-400 text-xs sm:text-[0.8rem] leading-relaxed mb-5">Haute couture and investment pieces.  luxury for the discerning collector.</p>
-            <a href="shop.html" class="group/btn mt-auto w-fit inline-flex items-center gap-2 text-[#1a1a1a] dark:text-white text-[0.65rem] sm:text-[0.7rem] font-bold uppercase tracking-[0.18em] hover:text-[#c9a96e] dark:hover:text-[#c9a96e] transition-colors duration-300">
+            <p class="text-[#1a1a1a] dark:text-white dark:text-white text-xs sm:text-[0.8rem] leading-relaxed mb-5 font-medium">Haute couture and investment pieces.  luxury for the discerning collector.</p>
+            <a href="shop.html" class="group/btn mt-auto w-fit inline-flex items-center gap-2 text-[#1a1a1a] dark:text-white text-[0.65rem] sm:text-[0.7rem] font-bold uppercase tracking-[0.18em] hover:text-[#a0722a] dark:hover:text-[#a0722a] transition-colors duration-300">
               Explore
               <svg class="w-3.5 h-3.5 group-hover/btn:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
             </a>
@@ -161,9 +165,9 @@
   <section id="collections-grid" class="py-16 sm:py-20 md:py-24 lg:py-28">
     <div class="max-w-[1400px] mx-auto px-4 sm:px-6">
       <div class="text-center mb-12 sm:mb-16 md:mb-20">
-        <span class="inline-block text-[#c9a96e] text-[0.65rem] sm:text-[0.7rem] font-bold uppercase tracking-[0.3em] mb-3 sm:mb-4">Our Range</span>
+        <span class="inline-block text-[#a0722a] text-[0.65rem] sm:text-[0.7rem] font-bold uppercase tracking-[0.3em] mb-3 sm:mb-4">Our Range</span>
         <h2 class="font-playfair text-3xl sm:text-4xl md:text-5xl font-bold text-[#1a1a1a] dark:text-white leading-tight mb-3 sm:mb-4">Shop by Collection</h2>
-        <p class="text-gray-700 dark:text-gray-400 text-sm sm:text-base font-light tracking-wide max-w-xl mx-auto">Curated styles for every occasion, designed to elevate your wardrobe.</p>
+        <p class="text-[#1a1a1a] dark:text-white text-sm sm:text-base font-normal tracking-wide max-w-xl mx-auto">Curated styles for every occasion, designed to elevate your wardrobe.</p>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-6">
@@ -258,11 +262,11 @@
     <div class="absolute inset-0 bg-[#1a1a1a]/90"></div>
     <div class="absolute inset-0 bg-gradient-to-r from-[#1a1a1a]/80 via-[#1a1a1a]/50 to-[#1a1a1a]/80"></div>
     <div class="relative z-10 max-w-[1400px] mx-auto px-4 sm:px-6 py-20 sm:py-24 md:py-28 lg:py-32 text-center">
-      <span class="inline-block text-[#c9a96e] text-[0.6rem] sm:text-[0.65rem] font-bold uppercase tracking-[0.3em] mb-4 sm:mb-5">Need Help?</span>
+      <span class="inline-block text-[#a0722a] text-[0.6rem] sm:text-[0.65rem] font-bold uppercase tracking-[0.3em] mb-4 sm:mb-5">Need Help?</span>
       <h2 class="font-playfair text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4 sm:mb-5" style="text-shadow: 0 2px 20px rgba(0,0,0,0.3);">Can't Find What You're Looking For?</h2>
       <p class="text-white/60 text-sm sm:text-base md:text-lg font-light tracking-wide max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed">Our personal stylists are ready to help you find the perfect pieces for your wardrobe. Get in touch for a curated shopping experience.</p>
       <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-8 sm:mb-10">
-        <a href="contact.html" class="group inline-flex items-center gap-2 px-8 sm:px-10 py-3.5 sm:py-4 bg-[#c9a96e] text-white text-xs font-semibold uppercase tracking-[0.15em] rounded-full hover:bg-[#b8923a] transition-all duration-300 shadow-lg shadow-[#c9a96e]/20">
+        <a href="contact.html" class="group inline-flex items-center gap-2 px-8 sm:px-10 py-3.5 sm:py-4 bg-[#a0722a] text-white text-xs font-semibold uppercase tracking-[0.15em] rounded-full hover:bg-[#8a5e1a] transition-all duration-300 shadow-lg shadow-[#a0722a]/20">
           Contact Our Stylists
           <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
         </a>
@@ -272,15 +276,15 @@
       </div>
       <div class="flex flex-wrap items-center justify-center gap-6 sm:gap-8 md:gap-10 text-white/40">
         <div class="flex items-center gap-2">
-          <svg class="w-4 h-4 text-[#c9a96e]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+          <svg class="w-4 h-4 text-[#a0722a]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
           <span class="text-[0.65rem] sm:text-[0.7rem] uppercase tracking-wider">Free Shipping</span>
         </div>
         <div class="flex items-center gap-2">
-          <svg class="w-4 h-4 text-[#c9a96e]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+          <svg class="w-4 h-4 text-[#a0722a]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
           <span class="text-[0.65rem] sm:text-[0.7rem] uppercase tracking-wider">Easy Returns</span>
         </div>
         <div class="flex items-center gap-2">
-          <svg class="w-4 h-4 text-[#c9a96e]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+          <svg class="w-4 h-4 text-[#a0722a]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
           <span class="text-[0.65rem] sm:text-[0.7rem] uppercase tracking-wider">Secure Checkout</span>
         </div>
       </div>
